@@ -1,0 +1,29 @@
+{
+ "name": "Undercover Animés",
+ "short_name": "Undercover",
+ "description": "Le jeu Undercover version animés, à jouer entre amis.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1b1826",
+ "theme_color": "#1b1826",
+ "icons": [
+  {
+   "src": "icones/192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/masque.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

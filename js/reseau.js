@@ -3,6 +3,20 @@ const PREFIXE = 'uc-animes-7f3-';
 const OPTIONS = { debug: 0, config: { iceServers: [{ urls: ['stun:stun.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] }] } };
 const SILENCE = 12000;
 
+// Un message WebRTC est limité à 16 Ko : au-delà (photos, longues listes), on l'envoie en morceaux.
+const MORCEAU = 4000; let numero = 0;
+export function poster(c, m) {
+  const s = JSON.stringify(m); if (s.length <= MORCEAU) return c.send(m);
+  const id = ++numero, n = Math.ceil(s.length / MORCEAU);
+  for (let i = 0; i < n; i++) c.send({ t: '_', id, i, n, d: s.slice(i * MORCEAU, (i + 1) * MORCEAU) });
+}
+const recoller = suite => { let id = null, bouts = []; return m => {
+  if (m?.t !== '_') return suite(m);
+  if (m.id !== id) { id = m.id; bouts = []; }
+  if (m.i !== bouts.length || m.n > 60) return; // l'ordre est garanti par la connexion
+  bouts.push(String(m.d)); if (bouts.length === m.n) { const s = bouts.join(''); id = null; try { m = JSON.parse(s); } catch { return; } suite(m); }
+}; };
+
 export function heberger(code, { message, coupure, etat }) {
   const vus = new Map(); let peer, fini = false, minuteur;
   const ouvrir = () => {
@@ -11,7 +25,8 @@ export function heberger(code, { message, coupure, etat }) {
     peer.on('open', () => etat('ok'));
     peer.on('connection', c => {
       c.on('open', () => vus.set(c, Date.now()));
-      c.on('data', m => { if (!vus.has(c)) return; vus.set(c, Date.now()); if (m?.t === 'ping') c.send({ t: 'pong' }); else if (m && typeof m === 'object') message(c, m); });
+      const lire = recoller(m => { if (m && typeof m === 'object') message(c, m); });
+      c.on('data', m => { if (!vus.has(c)) return; vus.set(c, Date.now()); if (m?.t === 'ping') c.send({ t: 'pong' }); else lire(m); });
       c.on('close', () => perdre(c)); c.on('error', () => perdre(c));
     });
     // Les liaisons déjà ouvertes survivent à une coupure du serveur de mise en relation.
@@ -42,12 +57,13 @@ export function rejoindre(code, bonjour, { message, etat }) {
     peer.on('open', () => {
       if (moi !== peer) return;
       const c = conn = moi.connect(PREFIXE + code, { serialization: 'json', reliable: true });
-      c.on('open', () => { if (moi !== peer) return; clearTimeout(limite); essais = 0; deja = true; dernier = Date.now(); c.send(bonjour()); etat('ok', {}); });
-      c.on('data', m => { if (moi !== peer) return; dernier = Date.now(); if (m?.t !== 'pong') message(m); });
+      c.on('open', () => { if (moi !== peer) return; clearTimeout(limite); essais = 0; deja = true; dernier = Date.now(); poster(c, bonjour()); etat('ok', {}); });
+      const lire = recoller(message);
+      c.on('data', m => { if (moi !== peer) return; dernier = Date.now(); if (m?.t !== 'pong') lire(m); });
       c.on('close', () => rate('coupure'));
     });
   };
-  const envoyer = m => { if (conn?.open) { conn.send(m); return true; } return false; };
+  const envoyer = m => { if (conn?.open) { poster(conn, m); return true; } return false; };
   const battement = setInterval(() => {
     if (!dernier || fini) return;
     if (Date.now() - dernier > SILENCE) { dernier = 0; etat('coupure', { essais, deja }); relancer(); } else envoyer({ t: 'ping' });

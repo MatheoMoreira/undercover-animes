@@ -4,12 +4,12 @@ const P = [{ c: 'perso', l: 1, w: [{ n: 'Naruto', alt: ['Naruto Uzumaki'] }, { n
 const partie = (n, r) => { const S = M.nouvelEtat('TEST'); for (let i = 0; i < n; i++) M.ajouter(S, { jeton: 't' + i, nom: 'J' + i }); if (r) Object.assign(S.reglages, { auto: false }, r); M.agir(S, 1, { t: 'lancer' }, true, P); return S; };
 const cartes = S => M.vivants(S).forEach(j => M.agir(S, j.pid, { t: 'vu' }));
 const depart = S => { assert.equal(S.phase, 'roue'); M.agir(S, null, { t: 'depart' }, true); };
-const indices = S => { while (S.phase === 'indices') M.agir(S, S.file[S.tour], { t: 'indice', tour: S.tour }); };
+const indices = (S, garder) => { while (S.phase === 'indices') M.agir(S, M.orateur(S), { t: 'indice', tour: S.tour }); if (S.phase === 'debat' && !garder) M.agir(S, 1, { t: 'forcer' }, true); };
 const eliminer = (S, c) => M.vivants(S).forEach(j => M.agir(S, j.pid, { t: 'vote', pour: j.pid === c ? M.vivants(S).find(x => x.pid !== c).pid : c }));
 
 test('parties aléatoires : toujours une fin, jamais de fuite', () => {
   for (let k = 0; k < 1200; k++) {
-    const n = 3 + k % 14, S = partie(n, k % 2 ? { uc: k % 4, mw: k % 3 } : null); let g = 0;
+    const n = 3 + k % 14, S = partie(n, k % 2 ? { uc: k % 4, mw: k % 3 } : null); let g = 0; S.reglages.unVote = k % 5 === 0; S.reglages.tours = 1 + k % 3;
     while (S.phase !== 'fin') {
       assert.ok(g++ < 500, 'partie sans fin');
       for (const j of S.joueurs) {
@@ -22,6 +22,7 @@ test('parties aléatoires : toujours une fin, jamais de fuite', () => {
       if (S.phase === 'cartes') cartes(S);
       else if (S.phase === 'roue') { const avant = S.roue.pid; assert.equal(S.file[0], avant); assert.notEqual(S.joueurs.find(j => j.pid === avant).role, 'blanc'); assert.equal(new Set(S.file).size, M.vivants(S).length); depart(S); }
       else if (S.phase === 'indices') { assert.notEqual(S.joueurs.find(j => j.pid === S.file[0]).role, 'blanc'); indices(S); }
+      else if (S.phase === 'debat') M.agir(S, null, { t: 'forcer' }, true);
       else if (S.phase === 'vote') { const c = S.candidats || M.vivants(S).map(j => j.pid);
         for (const j of M.vivants(S)) { if (S.phase !== 'vote') break; const o = (S.candidats || c).filter(p => p !== j.pid); if (o.length) M.agir(S, j.pid, { t: 'vote', pour: o[Math.random() * o.length | 0] }); }
       } else if (S.phase === 'sortie') { if (S.sortie.role === 'blanc') M.agir(S, S.sortie.pid, { t: 'deviner', mot: 'zzz' }); M.agir(S, 1, { t: 'continuer' }, true); }
@@ -54,7 +55,7 @@ test('double appui et non-chef', () => {
 });
 test('départs en cours de partie, à chaque phase', () => {
   for (let k = 0; k < 800; k++) { const S = partie(6); if (k % 4) cartes(S); if (k % 8 > 3 && k % 4) depart(S); if (k % 4 > 1) { if (S.phase === 'roue') depart(S); indices(S); } if (k % 4 === 3) M.agir(S, 1, { t: 'vote', pour: 2 });
-    while (S.joueurs.length > 1) { M.retirer(S, S.joueurs[Math.random() * S.joueurs.length | 0].pid); if (S.phase === 'indices') assert.ok(S.file.includes(S.file[S.tour])); S.joueurs.forEach(j => M.vue(S, j.pid)); }
+    while (S.joueurs.length > 1) { M.retirer(S, S.joueurs[Math.random() * S.joueurs.length | 0].pid); if (S.phase === 'indices') assert.ok(S.joueurs.some(j => j.pid === M.orateur(S))); S.joueurs.forEach(j => M.vue(S, j.pid)); }
     assert.equal(S.phase, 'fin'); }
 });
 test('pas de répétition de paire et noms en double', () => {
@@ -62,7 +63,7 @@ test('pas de répétition de paire et noms en double', () => {
   assert.equal(M.ajouter(S, { nom: 'j0' }).nom, 'j0 2');
 });
 test('la roue change de personne et les ajouts sont tirés', () => {
-  const S = partie(4); cartes(S); const p = S.roue.pid; depart(S); indices(S);
+  const S = partie(4); S.reglages.unVote = false; cartes(S); const p = S.roue.pid; depart(S); indices(S);
   [[1, 2], [2, 1], [3, 1], [4, 2]].forEach(([d, x]) => M.agir(S, d, { t: 'vote', pour: x })); [[1, 2], [2, 1], [3, 1], [4, 2]].forEach(([d, x]) => M.agir(S, d, { t: 'vote', pour: x }));
   M.agir(S, 1, { t: 'continuer' }, true); assert.notEqual(S.roue.pid, p);
   const A = [...P, { c: 'ajout', l: 1, w: [{ n: 'X' }, { n: 'Y' }] }]; let vus = 0;
@@ -83,3 +84,34 @@ test('maître du jeu : ne joue pas, voit tout, choisit la paire', () => {
   M.retirer(S, 2); assert.equal(S.mj, null); cartes(S); depart(S); indices(S); assert.equal(S.phase, 'vote');
 });
 test('personnages désactivés', () => { const S = M.nouvelEtat('E'); S.reglages.exclus = ['Boruto/']; assert.deepEqual(M.pairesPossibles(S, P).map(p => p.w[0].n), ['Death Note']); });
+test('deux tours d’indices puis vote', () => { const S = partie(4); cartes(S); depart(S); const vus = []; while (S.phase === 'indices') { vus.push(M.orateur(S)); M.agir(S, M.orateur(S), { t: 'indice', tour: S.tour }); } assert.deepEqual(vus, [...S.file, ...S.file]); assert.equal(S.phase, 'debat'); S.joueurs.forEach(j => M.agir(S, j.pid, { t: 'pret' })); assert.equal(S.phase, 'vote'); });
+test('un départ au second tour garde le bon orateur', () => { const S = partie(6); cartes(S); depart(S); for (let i = 0; i < 8; i++) M.agir(S, M.orateur(S), { t: 'indice', tour: S.tour }); const suivant = M.orateur(S); M.retirer(S, S.file[0]); if (S.phase === 'indices') { assert.equal(M.orateur(S), suivant); assert.equal(Math.floor(S.tour / S.file.length), 1); } });
+test('un seul vote termine la partie', () => {
+  for (const bon of [true, false]) { const S = partie(5, { uc: 1, mw: 1 }); cartes(S); depart(S); indices(S); const c = S.joueurs.find(j => j.role === (bon ? 'undercover' : 'civil')); eliminer(S, c.pid); M.agir(S, 1, { t: 'continuer' }, true);
+    assert.equal(S.phase, 'fin'); assert.equal(S.gagnant, bon ? 'civil' : 'imposteurs'); assert.equal(S.joueurs.reduce((s, j) => s + j.score, 0), bon ? 6 : 16); }
+});
+test('minuteurs : indices puis débat', () => {
+  const S = partie(4); cartes(S); depart(S); M.agir(S, null, { t: 'temps' }, true); assert.equal(S.tour, 0, 'pas avant l’heure');
+  S.echeance = Date.now() - 1; M.agir(S, 2, { t: 'temps' }, false); assert.equal(S.tour, 0); M.agir(S, null, { t: 'temps' }, true); assert.equal(S.tour, 1); assert.ok(M.vue(S, 1).reste > 29000);
+  indices(S, true); assert.equal(S.phase, 'debat'); S.echeance = Date.now() - 1; M.agir(S, null, { t: 'temps' }, true); assert.equal(S.phase, 'vote'); assert.equal(S.echeance, null);
+});
+test('indices écrits : obligatoires et visibles', () => {
+  const S = partie(4); S.reglages.oral = false; cartes(S); depart(S); const p = M.orateur(S);
+  M.agir(S, p, { t: 'indice', tour: 0, mot: '  ' }); assert.equal(S.tour, 0); M.agir(S, p, { t: 'indice', tour: 0, mot: ' ninja  blond ' }); assert.equal(S.tour, 1);
+  assert.deepEqual(M.vue(S, 2).indices, [{ pid: p, tour: 1, manche: 1, mot: 'ninja blond' }]); M.agir(S, 1, { t: 'indice', tour: 1, passer: true }, true); assert.equal(S.tour, 2);
+});
+test('vote blanc', () => {
+  const S = partie(4); cartes(S); indices((depart(S), S)); [1, 2, 3].forEach(p => M.agir(S, p, { t: 'vote', pour: 0 })); assert.equal(S.phase, 'vote'); M.agir(S, 4, { t: 'vote', pour: 1 }); assert.equal(S.sortie.pid, 1);
+  const T = partie(4); cartes(T); depart(T); indices(T); [1, 2, 3, 4].forEach(p => M.agir(T, p, { t: 'vote', pour: 0 })); assert.equal(T.phase, 'sortie'); assert.equal(T.sortie.pid, null);
+});
+test('pari secret, statistiques et historique', () => {
+  const S = partie(4); cartes(S); depart(S); indices(S); const u = S.joueurs.find(j => j.role === 'undercover'), c = S.joueurs.find(j => j.role === 'civil');
+  M.agir(S, c.pid, { t: 'pari', pour: u.pid }); M.agir(S, c.pid, { t: 'pari', pour: c.pid }); assert.equal(S.paris[c.pid], u.pid, 'un seul pari');
+  assert.ok(!JSON.stringify(M.vue(S, u.pid)).includes('paris"')); eliminer(S, u.pid); M.agir(S, 1, { t: 'continuer' }, true);
+  assert.equal(c.score, 4); assert.equal(S.stats[c.nom.toLowerCase()].paris, 1); assert.equal(S.stats[u.nom.toLowerCase()].elimine, 1); assert.equal(S.historique[0].uc[0], u.nom);
+});
+test('tournoi de 5 parties puis podium', () => {
+  const S = M.nouvelEtat('T'); for (let i = 0; i < 4; i++) M.ajouter(S, { nom: 'J' + i }); S.reglages.tournoi = true; S.joueurs[0].score = 99;
+  for (let k = 1; k <= 5; k++) { M.agir(S, 1, { t: 'lancer' }, true, P); assert.equal(S.tournoi.n, k); if (k === 1) assert.equal(S.joueurs[0].score, 0); if (k < 5) M.agir(S, 1, { t: 'podium' }, true); cartes(S); depart(S); indices(S); eliminer(S, 2); if (S.sortie.role === 'blanc') M.agir(S, 2, { t: 'deviner', mot: 'zz' }); M.agir(S, 1, { t: 'continuer' }, true); assert.equal(S.phase, 'fin'); }
+  M.agir(S, 1, { t: 'lancer' }, true, P); assert.equal(S.phase, 'fin'); M.agir(S, 1, { t: 'podium' }, true); assert.equal(S.phase, 'podium'); M.agir(S, 1, { t: 'salon' }, true); assert.equal(S.tournoi, null);
+});
