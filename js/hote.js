@@ -4,7 +4,7 @@ import PAIRES from './paires.js';
 import { heberger } from './reseau.js';
 import { former } from './anilist.js';
 
-export const DUREE_ROUE = 9000;
+export const DUREE_ROUE = 10600;
 // Un personnage déjà présent dans nos listes garde le nom que tout le monde connaît.
 const connus = new Map(PAIRES.filter(p => p.c === 'perso').flatMap(p => p.w).filter(m => m.img).map(m => [m.img, m]));
 const connu0 = m => connus.has(m.img) ? { ...connus.get(m.img), alt: [...(connus.get(m.img).alt || []), ...m.alt, m.n] } : m;

@@ -24,6 +24,7 @@ Site statique, sans installation ni compilation. Les appareils se parlent direct
 | `js/anilist.js` | Recherche de personnages et binômes proches |
 | `js/reseau.js` | Connexion et reconnexion |
 | `js/app.js`, `style.css` | Interface |
+| `js/ambiance.js` | Couleur de l'écran et trame de manga |
 | `tools/paires.txt` | **Les paires de mots, à modifier ici** |
 
 Après une modification des paires : `node tools/generer.mjs`. Tests : `node --test tools/*.test.mjs`.

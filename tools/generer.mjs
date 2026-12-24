@@ -31,7 +31,7 @@ for (let i = 0; i < todo.length; i += 6) {
   fs.writeFileSync(cacheFile, JSON.stringify(cache, null, 1));
   await new Promise(f => setTimeout(f, 2200));
 }
-const out = pairs.map(p => ({ c: p.cat, l: p.niv, w: p.mots.map(m => ({ n: m.n, ...(m.s && { s: m.s }), ...(m.alt.length && { alt: m.alt }), ...(cache[m.k] && { img: cache[m.k].img }) })) }));
+const out = pairs.map(p => ({ c: p.cat, l: p.niv, w: p.mots.map(m => ({ n: m.n, ...(m.s && { s: m.s }), ...(m.alt.length && { alt: m.alt }), ...(cache[m.k] && { img: cache[m.k].img, ...(cache[m.k].h && { h: cache[m.k].h }) }) })) }));
 fs.writeFileSync(new URL('../js/paires.js', dir), '// Fichier généré par tools/generer.mjs : modifier tools/paires.txt\nexport default [\n' + out.map(o => JSON.stringify(o)).join(',\n') + '\n];\n');
 console.log(out.length, 'paires', Object.keys(cache).length, 'images');
 for (const [k, v] of Object.entries(cache)) console.log(k, '=>', v.trouve);

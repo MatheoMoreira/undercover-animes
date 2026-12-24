@@ -1,918 +1,1834 @@
 {
  "perso|Satoru Gojou|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b127691-9zqh1xpIubn7.png",
-  "trouve": "Satoru Gojou / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Satoru Gojou / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   195,
+   85
+  ]
  },
  "perso|Kakashi Hatake|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b85-mkVBh2yjxjmx.png",
-  "trouve": "Kakashi Hatake / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Kakashi Hatake / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   15,
+   23
+  ]
  },
  "perso|Luffy Monkey|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png",
-  "trouve": "Luffy Monkey / ONE PIECE, ONE PIECE"
+  "trouve": "Luffy Monkey / ONE PIECE, ONE PIECE",
+  "h": [
+   15,
+   85
+  ]
  },
  "perso|Natsu Dragneel|Fairy Tail": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5187-y1OEdRu9sPN2.png",
-  "trouve": "Natsu Dragneel / FAIRY TAIL, FAIRY TAIL (2014)"
+  "trouve": "Natsu Dragneel / FAIRY TAIL, FAIRY TAIL (2014)",
+  "h": [
+   5,
+   48
+  ]
  },
  "perso|Gokuu Son|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/246-wsRRr6z1kii8.png",
-  "trouve": "Gokuu Son / Dragon Ball Z, Dragon Ball"
+  "trouve": "Gokuu Son / Dragon Ball Z, Dragon Ball",
+  "h": [
+   15,
+   85
+  ]
  },
  "perso|Saitama|One Punch Man": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b73935-ON5d0mAcrItd.jpg",
-  "trouve": "Saitama / One Punch Man, One Punch Man 2"
+  "trouve": "Saitama / One Punch Man, One Punch Man 2",
+  "h": [
+   25,
+   42
+  ]
  },
  "perso|Naruto Uzumaki|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b17-phjcWCkRuIhu.png",
-  "trouve": "Naruto Uzumaki / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Naruto Uzumaki / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   65,
+   85
+  ]
  },
  "perso|Asta|Black Clover": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b123285-tKijiuQErDS0.png",
-  "trouve": "Asta / Black Clover"
+  "trouve": "Asta / Black Clover",
+  "h": [
+   15,
+   42
+  ]
  },
  "perso|Sasuke Uchiha|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b13-SISLEw1oAD7a.png",
-  "trouve": "Sasuke Uchiha / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Sasuke Uchiha / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   5,
+   22
+  ]
  },
  "perso|Vegeta|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b913-NIFkKazWM8VO.png",
-  "trouve": "Vegeta / Dragon Ball Z, Dragon Ball Super"
+  "trouve": "Vegeta / Dragon Ball Z, Dragon Ball Super",
+  "h": [
+   215,
+   85
+  ]
  },
  "perso|Zoro Roronoa|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png",
-  "trouve": "Zoro Roronoa / ONE PIECE, ONE PIECE"
+  "trouve": "Zoro Roronoa / ONE PIECE, ONE PIECE",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Dracule Mihawk|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png",
-  "trouve": "Dracule Mihawk / ONE PIECE, ONE PIECE"
+  "trouve": "Dracule Mihawk / ONE PIECE, ONE PIECE",
+  "h": [
+   5,
+   59
+  ]
  },
  "perso|Sanji|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png",
-  "trouve": "Sanji / ONE PIECE, ONE PIECE"
+  "trouve": "Sanji / ONE PIECE, ONE PIECE",
+  "h": [
+   55,
+   85
+  ]
  },
  "perso|Zenitsu Agatsuma|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png",
-  "trouve": "Zenitsu Agatsuma / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Zenitsu Agatsuma / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   35,
+   85
+  ]
  },
  "perso|Nezuko Kamado|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png",
-  "trouve": "Nezuko Kamado / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Nezuko Kamado / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   5,
+   27
+  ]
  },
  "perso|Anya Forger|Spy x Family": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b138100-4Li0tWRCa5bQ.png",
-  "trouve": "Anya Forger / SPY×FAMILY, SPY×FAMILY Part 2"
+  "trouve": "Anya Forger / SPY×FAMILY, SPY×FAMILY Part 2",
+  "h": [
+   5,
+   44
+  ]
  },
  "perso|Light Yagami|Death Note": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b80-26EhwSsSqQ50.png",
-  "trouve": "Light Yagami / DEATH NOTE, Death Parade"
+  "trouve": "Light Yagami / DEATH NOTE, Death Parade",
+  "h": [
+   15,
+   57
+  ]
  },
  "perso|Lelouch Lamperouge|Code Geass": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b417-gVLmIJu9phcK.png",
-  "trouve": "Lelouch Lamperouge / Code Geass: Hangyaku no Lelouch, Code Geass: Hangyaku no Lelouch R2"
+  "trouve": "Lelouch Lamperouge / Code Geass: Hangyaku no Lelouch, Code Geass: Hangyaku no Lelouch R2",
+  "h": [
+   55,
+   39
+  ]
  },
  "perso|L Lawliet|Death Note": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png",
-  "trouve": "L Lawliet / DEATH NOTE, DEATH NOTE"
+  "trouve": "L Lawliet / DEATH NOTE, DEATH NOTE",
+  "h": [
+   195,
+   25
+  ]
  },
  "perso|Nate River|Death Note": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/n464-6KeJpU6g7Hwj.jpg",
-  "trouve": "Nate River / DEATH NOTE, DEATH NOTE"
+  "trouve": "Nate River / DEATH NOTE, DEATH NOTE",
+  "h": [
+   25,
+   24
+  ]
  },
  "perso|Levi|L'Attaque des Titans": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png",
-  "trouve": "Levi / Shingeki no Kyojin, Shingeki no Kyojin Season 2"
+  "trouve": "Levi / Shingeki no Kyojin, Shingeki no Kyojin Season 2",
+  "h": [
+   35,
+   24
+  ]
  },
  "perso|Giyuu Tomioka|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png",
-  "trouve": "Giyuu Tomioka / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Giyuu Tomioka / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   215,
+   66
+  ]
  },
  "perso|Mikasa Ackerman|L'Attaque des Titans": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png",
-  "trouve": "Mikasa Ackerman / Shingeki no Kyojin, Shingeki no Kyojin Season 2"
+  "trouve": "Mikasa Ackerman / Shingeki no Kyojin, Shingeki no Kyojin Season 2",
+  "h": [
+   25,
+   24
+  ]
  },
  "perso|Yor Forger|Spy x Family": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b138102-ZOAu9jI2d5ke.png",
-  "trouve": "Yor Forger / SPY×FAMILY, SPY×FAMILY Part 2"
+  "trouve": "Yor Forger / SPY×FAMILY, SPY×FAMILY Part 2",
+  "h": [
+   5,
+   49
+  ]
  },
  "perso|Eren Yeager|L'Attaque des Titans": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg",
-  "trouve": "Eren Yeager / Shingeki no Kyojin, Shingeki no Kyojin Season 2"
+  "trouve": "Eren Yeager / Shingeki no Kyojin, Shingeki no Kyojin Season 2",
+  "h": [
+   15,
+   30
+  ]
  },
  "perso|Ken Kaneki|Tokyo Ghoul": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b87275-mb13EWZBdbh3.png",
-  "trouve": "Ken Kaneki / Tokyo Ghoul, Tokyo Ghoul √A"
+  "trouve": "Ken Kaneki / Tokyo Ghoul, Tokyo Ghoul √A",
+  "h": [
+   335,
+   21
+  ]
  },
  "perso|Killua Zoldyck|Hunter x Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b27-Z5O02kQUydpT.jpg",
-  "trouve": "Killua Zoldyck / HUNTER×HUNTER (2011), HUNTER×HUNTER"
+  "trouve": "Killua Zoldyck / HUNTER×HUNTER (2011), HUNTER×HUNTER",
+  "h": [
+   225,
+   34
+  ]
  },
  "perso|Gon Freecss|Hunter x Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b30-lyFExKyDhefc.jpg",
-  "trouve": "Gon Freecss / HUNTER×HUNTER (2011), HUNTER×HUNTER"
+  "trouve": "Gon Freecss / HUNTER×HUNTER (2011), HUNTER×HUNTER",
+  "h": [
+   145,
+   75
+  ]
  },
  "perso|Itachi Uchiha|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b14-9Kb1E5oel1ke.png",
-  "trouve": "Itachi Uchiha / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Itachi Uchiha / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   355,
+   36
+  ]
  },
  "perso|Madara Uchiha|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b53901-HnRKSoHMG5Vg.png",
-  "trouve": "Madara Uchiha / NARUTO: Shippuuden, NARUTO"
+  "trouve": "Madara Uchiha / NARUTO: Shippuuden, NARUTO",
+  "h": [
+   15,
+   28
+  ]
  },
  "perso|Izuku Midoriya|My Hero Academia": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png",
-  "trouve": "Izuku Midoriya / Boku no Hero Academia, Boku no Hero Academia 2"
+  "trouve": "Izuku Midoriya / Boku no Hero Academia, Boku no Hero Academia 2",
+  "h": [
+   175,
+   33
+  ]
  },
  "perso|Katsuki Bakugou|My Hero Academia": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b88892-bdOha3lNcaN6.png",
-  "trouve": "Katsuki Bakugou / Boku no Hero Academia, Boku no Hero Academia 2"
+  "trouve": "Katsuki Bakugou / Boku no Hero Academia, Boku no Hero Academia 2",
+  "h": [
+   5,
+   44
+  ]
  },
  "perso|Toshinori Yagi|My Hero Academia": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89224-K6KEuQAuYKzq.jpg",
-  "trouve": "Toshinori Yagi / Boku no Hero Academia, Boku no Hero Academia 2"
+  "trouve": "Toshinori Yagi / Boku no Hero Academia, Boku no Hero Academia 2",
+  "h": [
+   55,
+   85
+  ]
  },
  "perso|Escanor|Seven Deadly Sins": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b90202-1H7FIX2hDmYd.png",
-  "trouve": "Escanor / Nanatsu no Taizai: Imashime no Fukkatsu, Nanatsu no Taizai: Kamigami no Gekirin"
+  "trouve": "Escanor / Nanatsu no Taizai: Imashime no Fukkatsu, Nanatsu no Taizai: Kamigami no Gekirin",
+  "h": [
+   35,
+   85
+  ]
  },
  "perso|Shouto Todoroki|My Hero Academia": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89220-KNBwaVFAR8FD.png",
-  "trouve": "Shouto Todoroki / Boku no Hero Academia, Boku no Hero Academia 2"
+  "trouve": "Shouto Todoroki / Boku no Hero Academia, Boku no Hero Academia 2",
+  "h": [
+   195,
+   85
+  ]
  },
  "perso|Gray Fullbuster|Fairy Tail": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b4839-p2SBgjdTxHxk.png",
-  "trouve": "Gray Fullbuster / FAIRY TAIL, FAIRY TAIL (2014)"
+  "trouve": "Gray Fullbuster / FAIRY TAIL, FAIRY TAIL (2014)",
+  "h": [
+   5,
+   35
+  ]
  },
  "perso|Tanjirou Kamado|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png",
-  "trouve": "Tanjirou Kamado / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Tanjirou Kamado / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   345,
+   55
+  ]
  },
  "perso|Yuuji Itadori|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b127212-FVm2tD0erQ5B.png",
-  "trouve": "Yuuji Itadori / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Yuuji Itadori / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   355,
+   51
+  ]
  },
  "perso|Kyoujurou Rengoku|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png",
-  "trouve": "Kyoujurou Rengoku / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Kyoujurou Rengoku / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   35,
+   85
+  ]
  },
  "perso|Ace Portgas|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg",
-  "trouve": "Ace Portgas / ONE PIECE, ONE PIECE"
+  "trouve": "Ace Portgas / ONE PIECE, ONE PIECE",
+  "h": [
+   15,
+   85
+  ]
  },
  "perso|Sukuna Ryoumen|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b133701-rCQuDpHr3UZL.png",
-  "trouve": "Sukuna / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Sukuna / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   335,
+   55
+  ]
  },
  "perso|Muzan Kibutsuji|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b129132-4nIZakUZ1o8W.jpg",
-  "trouve": "Muzan Kibutsuji / Kimetsu no Yaiba, Kimetsu no Yaiba: Yuukaku-hen"
+  "trouve": "Muzan Kibutsuji / Kimetsu no Yaiba, Kimetsu no Yaiba: Yuukaku-hen",
+  "h": [
+   15,
+   30
+  ]
  },
  "perso|Denji|Chainsaw Man": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b130102-FO1VHNnEnLlB.png",
-  "trouve": "Denji / Chainsaw Man, Chainsaw Man"
+  "trouve": "Denji / Chainsaw Man, Chainsaw Man",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Power|Chainsaw Man": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137079-6yLEUYR3bmpr.png",
-  "trouve": "Power / Chainsaw Man, Chainsaw Man"
+  "trouve": "Power / Chainsaw Man, Chainsaw Man",
+  "h": [
+   345,
+   85
+  ]
  },
  "perso|Inosuke Hashibira|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg",
-  "trouve": "Inosuke Hashibira / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Inosuke Hashibira / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   215,
+   37
+  ]
  },
  "perso|Nami|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png",
-  "trouve": "Nami / ONE PIECE"
+  "trouve": "Nami / ONE PIECE",
+  "h": [
+   205,
+   85
+  ]
  },
  "perso|Bulma|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b678-2YCe13F0tFos.jpg",
-  "trouve": "Bulma / Dragon Ball Z, Dragon Ball"
+  "trouve": "Bulma / Dragon Ball Z, Dragon Ball",
+  "h": [
+   205,
+   85
+  ]
  },
  "perso|Robin Nico|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png",
-  "trouve": "Robin Nico / ONE PIECE, ONE PIECE"
+  "trouve": "Robin Nico / ONE PIECE, ONE PIECE",
+  "h": [
+   235,
+   52
+  ]
  },
  "perso|Boa Hancock|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b16342-kVOF6V5Q94go.png",
-  "trouve": "Hancock Boa / ONE PIECE, ONE PIECE"
+  "trouve": "Hancock Boa / ONE PIECE, ONE PIECE",
+  "h": [
+   5,
+   52
+  ]
  },
  "perso|Usopp|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg",
-  "trouve": "Usopp / ONE PIECE, ONE PIECE"
+  "trouve": "Usopp / ONE PIECE, ONE PIECE",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Kuririn|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2159-qtEuMYyOUkwY.jpg",
-  "trouve": "Kuririn / Dragon Ball Z, Dragon Ball"
+  "trouve": "Kuririn / Dragon Ball Z, Dragon Ball",
+  "h": [
+   35,
+   85
+  ]
  },
  "perso|Chopper Tony Tony|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg",
-  "trouve": "Chopper Tony Tony / ONE PIECE, ONE PIECE"
+  "trouve": "Chopper Tony Tony / ONE PIECE, ONE PIECE",
+  "h": [
+   345,
+   85
+  ]
  },
  "perso|Happy|Fairy Tail": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5188-1jTaic3aJ7Ds.jpg",
-  "trouve": "Happy / FAIRY TAIL, FAIRY TAIL (2014)"
+  "trouve": "Happy / FAIRY TAIL, FAIRY TAIL (2014)",
+  "h": [
+   195,
+   85
+  ]
  },
  "perso|Franky|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png",
-  "trouve": "Franky / ONE PIECE, ONE PIECE"
+  "trouve": "Franky / ONE PIECE, ONE PIECE",
+  "h": [
+   55,
+   75
+  ]
  },
  "perso|Brook|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5627-av8oD3zhKvDl.png",
-  "trouve": "Brook / ONE PIECE, ONE PIECE"
+  "trouve": "Brook / ONE PIECE, ONE PIECE",
+  "h": [
+   35,
+   85
+  ]
  },
  "perso|Shanks|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b727-wUJx7M1z5xON.png",
-  "trouve": "Shanks / ONE PIECE, ONE PIECE"
+  "trouve": "Shanks / ONE PIECE, ONE PIECE",
+  "h": [
+   5,
+   85
+  ]
  },
  "perso|Edward Newgate|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg",
-  "trouve": "Newgate Edward / ONE PIECE, ONE PIECE"
+  "trouve": "Newgate Edward / ONE PIECE, ONE PIECE",
+  "h": [
+   25,
+   52
+  ]
  },
  "perso|Sabo|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b32893-3weZS61cdwLD.png",
-  "trouve": "Sabo / ONE PIECE, ONE PIECE"
+  "trouve": "Sabo / ONE PIECE, ONE PIECE",
+  "h": [
+   25,
+   50
+  ]
  },
  "perso|Buggy|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/n725-g04AaiaK5f9B.png",
-  "trouve": "Buggy / ONE PIECE, ONE PIECE"
+  "trouve": "Buggy / ONE PIECE, ONE PIECE",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Hisoka Morow|Hunter x Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b31-FZckOuu7L1un.png",
-  "trouve": "Hisoka Morow / HUNTER×HUNTER (2011), HUNTER×HUNTER"
+  "trouve": "Hisoka Morow / HUNTER×HUNTER (2011), HUNTER×HUNTER",
+  "h": [
+   345,
+   85
+  ]
  },
  "perso|Pikachu|Pokémon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b3891-edgrZOgCJ9do.jpg",
-  "trouve": "Pikachu / Pocket Monsters, Pocket Monsters: Mewtwo no Gyakushuu"
+  "trouve": "Pikachu / Pocket Monsters, Pocket Monsters: Mewtwo no Gyakushuu",
+  "h": [
+   55,
+   85
+  ]
  },
  "perso|Agumon|Digimon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b4950-7ABdx6j3jmdE.png",
-  "trouve": "Agumon / Digimon Adventure, Digimon Adventure 02"
+  "trouve": "Agumon / Digimon Adventure, Digimon Adventure 02",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Satoshi|Pokémon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2473-JDoo3I82Km4l.png",
-  "trouve": "Satoshi / Pocket Monsters, Pocket Monsters: Mewtwo no Gyakushuu"
+  "trouve": "Satoshi / Pocket Monsters, Pocket Monsters: Mewtwo no Gyakushuu",
+  "h": [
+   215,
+   85
+  ]
  },
  "perso|Taichi Yagami|Digimon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1907-ZWmX1dVGPfqn.png",
-  "trouve": "Taichi Yagami / Digimon Adventure, Digimon Adventure 02"
+  "trouve": "Taichi Yagami / Digimon Adventure, Digimon Adventure 02",
+  "h": [
+   215,
+   85
+  ]
  },
  "perso|Musashi|Pokémon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b3935-m000RuoIVOGI.png",
-  "trouve": "Musashi / Pocket Monsters"
+  "trouve": "Musashi / Pocket Monsters",
+  "h": [
+   325,
+   85
+  ]
  },
  "perso|Kojirou|Pokémon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b3936-5sX4EZIY2BRU.png",
-  "trouve": "Kojirou / Pocket Monsters"
+  "trouve": "Kojirou / Pocket Monsters",
+  "h": [
+   355,
+   45
+  ]
  },
  "perso|Takeshi|Pokémon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b3854-qMVUF2YmWYoW.png",
-  "trouve": "Takeshi / Pocket Monsters"
+  "trouve": "Takeshi / Pocket Monsters",
+  "h": [
+   35,
+   66
+  ]
  },
  "perso|Kasumi|Pokémon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2909-wNDR5aaxwDdi.png",
-  "trouve": "Kasumi / Pocket Monsters"
+  "trouve": "Kasumi / Pocket Monsters",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Freeza|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b3694-bDfOdSSdFfPv.png",
-  "trouve": "Freeza / Dragon Ball Z, Dragon Ball Super"
+  "trouve": "Freeza / Dragon Ball Z, Dragon Ball Super",
+  "h": [
+   275,
+   37
+  ]
  },
  "perso|Cell|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/3908.jpg",
-  "trouve": "Cell / Dragon Ball Z"
+  "trouve": "Cell / Dragon Ball Z",
+  "h": [
+   55,
+   36
+  ]
  },
  "perso|Trunks|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2707-YKWmn4q87oF8.png",
-  "trouve": "Trunks / Dragon Ball Z, Dragon Ball Super"
+  "trouve": "Trunks / Dragon Ball Z, Dragon Ball Super",
+  "h": [
+   215,
+   85
+  ]
  },
  "perso|Gohan Son|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2093-kdFZhqcNSsqW.png",
-  "trouve": "Gohan Son / Dragon Ball Z, Dragon Ball Super"
+  "trouve": "Gohan Son / Dragon Ball Z, Dragon Ball Super",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Kame Sennin|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b6167-aMPt1bHf5YbV.jpg",
-  "trouve": "Muten Roushi / Dragon Ball Z, Dragon Ball"
+  "trouve": "Muten Roushi / Dragon Ball Z, Dragon Ball",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Jiraiya|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png",
-  "trouve": "Jiraiya / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Jiraiya / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   25,
+   50
+  ]
  },
  "perso|Piccolo|Dragon Ball": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg",
-  "trouve": "Piccolo / Dragon Ball Z, Dragon Ball"
+  "trouve": "Piccolo / Dragon Ball Z, Dragon Ball",
+  "h": [
+   85,
+   85
+  ]
  },
  "perso|Sakura Haruno|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b145-IorfpI8arxeX.png",
-  "trouve": "Sakura Haruno / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Sakura Haruno / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   5,
+   51
+  ]
  },
  "perso|Hinata Hyuuga|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1555-Q41GLTV3FvYF.png",
-  "trouve": "Hinata Hyuuga / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Hinata Hyuuga / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   275,
+   24
+  ]
  },
  "perso|Rock Lee|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b306-oUTOO45xInXt.png",
-  "trouve": "Rock Lee / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Rock Lee / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   35,
+   66
+  ]
  },
  "perso|Might Guy|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b307-xieUEdhdTVwQ.png",
-  "trouve": "Guy Might / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Guy Might / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   5,
+   29
+  ]
  },
  "perso|Gaara|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1662-4E5J0LX9jZKZ.png",
-  "trouve": "Gaara / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Gaara / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   15,
+   85
+  ]
  },
  "perso|Neji Hyuuga|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1694-TL4obouDwJ7k.jpg",
-  "trouve": "Neji Hyuuga / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Neji Hyuuga / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   25,
+   23
+  ]
  },
  "perso|Tsunade|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2767-r61Cj9v8I0wl.png",
-  "trouve": "Tsunade Senju / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Tsunade Senju / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   35,
+   56
+  ]
  },
  "perso|Minato Namikaze|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2535-Xq9WKNPJQEt3.png",
-  "trouve": "Minato Namikaze / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Minato Namikaze / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Shikamaru Nara|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2007-QaesJlIZDifj.jpg",
-  "trouve": "Shikamaru Nara / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Shikamaru Nara / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   35,
+   34
+  ]
  },
  "perso|Ichigo Kurosaki|Bleach": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5-a7bkJgjhhigE.png",
-  "trouve": "Ichigo Kurosaki / BLEACH, BLEACH: Sennen Kessen-hen"
+  "trouve": "Ichigo Kurosaki / BLEACH, BLEACH: Sennen Kessen-hen",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Edward Elric|Fullmetal Alchemist": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg",
-  "trouve": "Edward Elric / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST, Hagane no Renkinjutsushi"
+  "trouve": "Edward Elric / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST, Hagane no Renkinjutsushi",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Alphonse Elric|Fullmetal Alchemist": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b12-tCKu8yK5kFL5.jpg",
-  "trouve": "Alphonse Elric / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST, Hagane no Renkinjutsushi"
+  "trouve": "Alphonse Elric / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST, Hagane no Renkinjutsushi",
+  "h": [
+   195,
+   22
+  ]
  },
  "perso|Usagi Tsukino|Sailor Moon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2030-GQvVYPEYkXCy.jpg",
-  "trouve": "Usagi Tsukino / Bishoujo Senshi Sailor Moon, Bishoujo Senshi Sailor Moon R"
+  "trouve": "Usagi Tsukino / Bishoujo Senshi Sailor Moon, Bishoujo Senshi Sailor Moon R",
+  "h": [
+   55,
+   85
+  ]
  },
  "perso|Sakura Kinomoto|Sakura chasseuse de cartes": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/2671-DflaemZz0xJo.png",
-  "trouve": "Sakura Kinomoto / Cardcaptor Sakura, Cardcaptor Sakura: Clear Card-hen"
+  "trouve": "Sakura Kinomoto / Cardcaptor Sakura, Cardcaptor Sakura: Clear Card-hen",
+  "h": [
+   35,
+   85
+  ]
  },
  "perso|Conan Edogawa|Détective Conan": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1742-NiV278NBFOvZ.png",
-  "trouve": "Conan Edogawa / Tonikaku Kawaii Season 2, Meitantei Conan"
+  "trouve": "Conan Edogawa / Tonikaku Kawaii Season 2, Meitantei Conan",
+  "h": [
+   25,
+   61
+  ]
  },
  "perso|Totoro|Mon voisin Totoro": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b269-sbPL4w1ygjSe.jpg",
-  "trouve": "Totoro / Tonari no Totoro, Kareshi Kanojo no Jijou"
+  "trouve": "Totoro / Tonari no Totoro, Kareshi Kanojo no Jijou",
+  "h": [
+   215,
+   62
+  ]
  },
  "perso|Kaonashi|Le Voyage de Chihiro": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b8298-ATUVKng0oyHR.png",
-  "trouve": "Kaonashi / Sen to Chihiro no Kamikakushi"
+  "trouve": "Kaonashi / Sen to Chihiro no Kamikakushi",
+  "h": [
+   195,
+   50
+  ]
  },
  "perso|Chihiro Ogino|Le Voyage de Chihiro": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b384-AoWCsQyG0WI7.png",
-  "trouve": "Chihiro Ogino / Sen to Chihiro no Kamikakushi"
+  "trouve": "Chihiro Ogino / Sen to Chihiro no Kamikakushi",
+  "h": [
+   195,
+   59
+  ]
  },
  "perso|Kiki|Kiki la petite sorcière": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b6866-Fe38ZMNvevnF.png",
-  "trouve": "Kiki / Majo no Takkyuubin, HUNGRY DAYS: Aoharu ka yo."
+  "trouve": "Kiki / Majo no Takkyuubin, HUNGRY DAYS: Aoharu ka yo.",
+  "h": [
+   195,
+   85
+  ]
  },
  "perso|Haku|Le Voyage de Chihiro": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b385-pKGCy3oYWxRa.png",
-  "trouve": "Haku / Sen to Chihiro no Kamikakushi"
+  "trouve": "Haku / Sen to Chihiro no Kamikakushi",
+  "h": [
+   85,
+   46
+  ]
  },
  "perso|Howl|Le Château ambulant": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b507-g9yz1GTLtPla.jpg",
-  "trouve": "Howl / Howl no Ugoku Shiro, Luo Xiaohei Zhan Ji"
+  "trouve": "Howl / Howl no Ugoku Shiro, Luo Xiaohei Zhan Ji",
+  "h": [
+   35,
+   40
+  ]
  },
  "perso|Tsubasa Oozora|Olive et Tom": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5620-AATHkO6L6JzX.jpg",
-  "trouve": "Tsubasa Oozora / Captain Tsubasa (2018), Captain Tsubasa"
+  "trouve": "Tsubasa Oozora / Captain Tsubasa (2018), Captain Tsubasa",
+  "h": [
+   205,
+   85
+  ]
  },
  "perso|Yoichi Isagi|Blue Lock": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b140856-wVzKSyvU7R5B.png",
-  "trouve": "Yoichi Isagi / Blue Lock, Blue Lock VS. U-20 JAPAN"
+  "trouve": "Yoichi Isagi / Blue Lock, Blue Lock VS. U-20 JAPAN",
+  "h": [
+   225,
+   50
+  ]
  },
  "perso|Ryou Saeba|City Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2065-wwqEhHDZtWkx.jpg",
-  "trouve": "Ryou Saeba / City Hunter, City Hunter 2"
+  "trouve": "Ryou Saeba / City Hunter, City Hunter 2",
+  "h": [
+   225,
+   32
+  ]
  },
  "perso|Loid Forger|Spy x Family": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b138101-7NCB0Md8zA6G.png",
-  "trouve": "Loid Forger / SPY×FAMILY, SPY×FAMILY Part 2"
+  "trouve": "Loid Forger / SPY×FAMILY, SPY×FAMILY Part 2",
+  "h": [
+   175,
+   43
+  ]
  },
  "perso|Jin-Woo Sung|Solo Leveling": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b129928-BCEjVaP0AQSw.png",
-  "trouve": "Jin-U Seong / Ore dake Level Up na Ken, Ore dake Level Up na Ken: Season 2 - Arise from the Shadow"
+  "trouve": "Jin-U Seong / Ore dake Level Up na Ken, Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
+  "h": [
+   15,
+   55
+  ]
  },
  "perso|Kazuto Kirigaya|Sword Art Online": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png",
-  "trouve": "Kazuto Kirigaya / Sword Art Online, Sword Art Online II"
+  "trouve": "Kazuto Kirigaya / Sword Art Online, Sword Art Online II",
+  "h": [
+   235,
+   29
+  ]
  },
  "perso|Doraemon|Doraemon": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b4304-4eXX8C1O4Pda.png",
-  "trouve": "Doraemon / Doraemon (1979), STAND BY ME Doraemon"
+  "trouve": "Doraemon / Doraemon (1979), STAND BY ME Doraemon",
+  "h": [
+   205,
+   85
+  ]
  },
  "perso|Law Trafalgar|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b13767-U604OJN9dxCn.jpg",
-  "trouve": "Law Trafalgar / ONE PIECE, ONE PIECE"
+  "trouve": "Law Trafalgar / ONE PIECE, ONE PIECE",
+  "h": [
+   35,
+   70
+  ]
  },
  "perso|Eustass Kid|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b14989-uykLqnBTdAc2.jpg",
-  "trouve": "Kid Eustass / ONE PIECE, ONE PIECE"
+  "trouve": "Kid Eustass / ONE PIECE, ONE PIECE",
+  "h": [
+   5,
+   67
+  ]
  },
  "perso|Doflamingo Donquixote|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2754-B4gGSlNYgsyh.jpg",
-  "trouve": "Doflamingo Donquixote / ONE PIECE, ONE PIECE"
+  "trouve": "Doflamingo Donquixote / ONE PIECE, ONE PIECE",
+  "h": [
+   15,
+   85
+  ]
  },
  "perso|Crocodile|One Piece": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2749-e8ebEBN1SlS2.png",
-  "trouve": "Crocodile / ONE PIECE, ONE PIECE"
+  "trouve": "Crocodile / ONE PIECE, ONE PIECE",
+  "h": [
+   85,
+   68
+  ]
  },
  "perso|Shinobu Kochou|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png",
-  "trouve": "Shinobu Kochou / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Shinobu Kochou / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   35,
+   30
+  ]
  },
  "perso|Mitsuri Kanroji|Demon Slayer": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png",
-  "trouve": "Mitsuri Kanroji / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen"
+  "trouve": "Mitsuri Kanroji / Kimetsu no Yaiba, Kimetsu no Yaiba: Mugen Ressha-hen",
+  "h": [
+   335,
+   76
+  ]
  },
  "perso|Makima|Chainsaw Man": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137080-UHcynYNjb5ZU.png",
-  "trouve": "Makima / Chainsaw Man, Chainsaw Man"
+  "trouve": "Makima / Chainsaw Man, Chainsaw Man",
+  "h": [
+   355,
+   85
+  ]
  },
  "perso|Esdeath|Akame ga Kill": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b65239-2S3t2vSyUew9.png",
-  "trouve": "Esdeath / Akame ga Kill!, Akame ga Kill!"
+  "trouve": "Esdeath / Akame ga Kill!, Akame ga Kill!",
+  "h": [
+   215,
+   63
+  ]
  },
  "perso|Aki Hayakawa|Chainsaw Man": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png",
-  "trouve": "Aki Hayakawa / Chainsaw Man, Chainsaw Man"
+  "trouve": "Aki Hayakawa / Chainsaw Man, Chainsaw Man",
+  "h": [
+   355,
+   85
+  ]
  },
  "perso|Kento Nanami|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b133704-8wLTGjc234q2.png",
-  "trouve": "Kento Nanami / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Kento Nanami / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   195,
+   43
+  ]
  },
  "perso|Megumi Fushiguro|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b126635-L0y3I92JSUkN.png",
-  "trouve": "Megumi Fushiguro / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Megumi Fushiguro / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   45,
+   24
+  ]
  },
  "perso|Nobara Kugisaki|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b133700-f6sOO3TcgLV6.png",
-  "trouve": "Nobara Kugisaki / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Nobara Kugisaki / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Maki Zenin|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b134167-5TCytk45YByD.png",
-  "trouve": "Maki Zenin / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Maki Zenin / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   175,
+   54
+  ]
  },
  "perso|Touji Fushiguro|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b162722-btzdghBizxKS.jpg",
-  "trouve": "Touji Fushiguro / Jujutsu Kaisen 2nd Season, Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen"
+  "trouve": "Touji Fushiguro / Jujutsu Kaisen 2nd Season, Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+  "h": [
+   135,
+   27
+  ]
  },
  "perso|Suguru Getou|Jujutsu Kaisen": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b133699-FCnXaISgazAi.png",
-  "trouve": "Suguru Getou / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season"
+  "trouve": "Suguru Getou / Jujutsu Kaisen, Jujutsu Kaisen 2nd Season",
+  "h": [
+   25,
+   20
+  ]
  },
  "perso|Orochimaru|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/n2455-V9tLMS3TIgJW.png",
-  "trouve": "Orochimaru / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Orochimaru / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   45,
+   21
+  ]
  },
  "perso|Kabuto Yakushi|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b2405-CqbcGW2tfaMV.png",
-  "trouve": "Kabuto Yakushi / NARUTO, NARUTO: Shippuuden"
+  "trouve": "Kabuto Yakushi / NARUTO, NARUTO: Shippuuden",
+  "h": [
+   25,
+   26
+  ]
  },
  "perso|Nagato|Naruto": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b3180-ITMGBLWNBOgV.png",
-  "trouve": "Pain / NARUTO: Shippuuden"
+  "trouve": "Pain / NARUTO: Shippuuden",
+  "h": [
+   15,
+   85
+  ]
  },
  "perso|Rukia Kuchiki|Bleach": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b6-25WoBeWMZXBc.png",
-  "trouve": "Rukia Kuchiki / BLEACH, BLEACH: Sennen Kessen-hen"
+  "trouve": "Rukia Kuchiki / BLEACH, BLEACH: Sennen Kessen-hen",
+  "h": [
+   25,
+   55
+  ]
  },
  "perso|Byakuya Kuchiki|Bleach": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b907-kgnDKeMtEN5y.png",
-  "trouve": "Byakuya Kuchiki / BLEACH, BLEACH: Sennen Kessen-hen"
+  "trouve": "Byakuya Kuchiki / BLEACH, BLEACH: Sennen Kessen-hen",
+  "h": [
+   345,
+   31
+  ]
  },
  "perso|Toushirou Hitsugaya|Bleach": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b245-buy3Cfn6IFSB.jpg",
-  "trouve": "Toushirou Hitsugaya / BLEACH, BLEACH: Sennen Kessen-hen"
+  "trouve": "Toushirou Hitsugaya / BLEACH, BLEACH: Sennen Kessen-hen",
+  "h": [
+   15,
+   40
+  ]
  },
  "perso|Kenpachi Zaraki|Bleach": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b909-slhoFBon7oiH.jpg",
-  "trouve": "Kenpachi Zaraki / BLEACH, BLEACH: Sennen Kessen-hen"
+  "trouve": "Kenpachi Zaraki / BLEACH, BLEACH: Sennen Kessen-hen",
+  "h": [
+   25,
+   26
+  ]
  },
  "perso|Guts|Berserk": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b422-XTaiTuvRohsV.png",
-  "trouve": "Guts / Berserk, Kenpuu Denki Berserk"
+  "trouve": "Guts / Berserk, Kenpuu Denki Berserk",
+  "h": [
+   345,
+   40
+  ]
  },
  "perso|Sousuke Aizen|Bleach": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1086-qR9218BjZTC0.png",
-  "trouve": "Sousuke Aizen / BLEACH, BLEACH: Sennen Kessen-hen"
+  "trouve": "Sousuke Aizen / BLEACH, BLEACH: Sennen Kessen-hen",
+  "h": [
+   45,
+   54
+  ]
  },
  "perso|Roy Mustang|Fullmetal Alchemist": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png",
-  "trouve": "Roy Mustang / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST, Hagane no Renkinjutsushi"
+  "trouve": "Roy Mustang / Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST, Hagane no Renkinjutsushi",
+  "h": [
+   225,
+   34
+  ]
  },
  "perso|Shigeo Kageyama|Mob Psycho 100": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89616-dXmdOc7L6SDi.png",
-  "trouve": "Shigeo Kageyama / Mob Psycho 100, Mob Psycho 100 II"
+  "trouve": "Shigeo Kageyama / Mob Psycho 100, Mob Psycho 100 II",
+  "h": [
+   235,
+   73
+  ]
  },
  "perso|Meliodas|Seven Deadly Sins": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b72921-XDHNd1wflN6P.png",
-  "trouve": "Meliodas / Nanatsu no Taizai, Nanatsu no Taizai: Imashime no Fukkatsu"
+  "trouve": "Meliodas / Nanatsu no Taizai, Nanatsu no Taizai: Imashime no Fukkatsu",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Erza Scarlet|Fairy Tail": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5189-GR1xdok9SFsN.jpg",
-  "trouve": "Erza Scarlet / FAIRY TAIL, FAIRY TAIL (2014)"
+  "trouve": "Erza Scarlet / FAIRY TAIL, FAIRY TAIL (2014)",
+  "h": [
+   345,
+   85
+  ]
  },
  "perso|Rem|Re:Zero": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b88575-Ayu8UPDA8NS6.png",
-  "trouve": "Rem / Re:Zero kara Hajimeru Isekai Seikatsu, Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season"
+  "trouve": "Rem / Re:Zero kara Hajimeru Isekai Seikatsu, Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
+  "h": [
+   215,
+   55
+  ]
  },
  "perso|Ram|Re:Zero": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b88576-NWkotUiJ3mK3.png",
-  "trouve": "Ram / Re:Zero kara Hajimeru Isekai Seikatsu"
+  "trouve": "Ram / Re:Zero kara Hajimeru Isekai Seikatsu",
+  "h": [
+   335,
+   85
+  ]
  },
  "perso|Frieren|Frieren": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png",
-  "trouve": "Frieren / Sousou no Frieren, Sousou no Frieren 2nd Season"
+  "trouve": "Frieren / Sousou no Frieren, Sousou no Frieren 2nd Season",
+  "h": [
+   45,
+   50
+  ]
  },
  "perso|Fern|Frieren": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b183965-uGFohBjlFoTp.png",
-  "trouve": "Fern / Sousou no Frieren, Sousou no Frieren 2nd Season"
+  "trouve": "Fern / Sousou no Frieren, Sousou no Frieren 2nd Season",
+  "h": [
+   315,
+   75
+  ]
  },
  "perso|Emilia|Re:Zero": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b88572-IzTwXEHSobRs.jpg",
-  "trouve": "Emilia / Re:Zero kara Hajimeru Isekai Seikatsu, Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season"
+  "trouve": "Emilia / Re:Zero kara Hajimeru Isekai Seikatsu, Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
+  "h": [
+   205,
+   42
+  ]
  },
  "perso|Zero Two|Darling in the FranXX": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b124381-2gAVq76HPfL2.png",
-  "trouve": "Zero Two / Darling in the Franxx, Dosanko Gal wa Namara Menkoi"
+  "trouve": "Zero Two / Darling in the Franxx, Dosanko Gal wa Namara Menkoi",
+  "h": [
+   355,
+   77
+  ]
  },
  "perso|Spike Spiegel|Cowboy Bebop": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1-ChxaldmieFlQ.png",
-  "trouve": "Spike Spiegel / Cowboy Bebop, Cowboy Bebop: Tengoku no Tobira"
+  "trouve": "Spike Spiegel / Cowboy Bebop, Cowboy Bebop: Tengoku no Tobira",
+  "h": [
+   55,
+   69
+  ]
  },
  "perso|Vash the Stampede|Trigun": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b162-kfdfqsX7Xjf0.png",
-  "trouve": "Vash the Stampede / TRIGUN, TRIGUN STAMPEDE"
+  "trouve": "Vash the Stampede / TRIGUN, TRIGUN STAMPEDE",
+  "h": [
+   5,
+   85
+  ]
  },
  "perso|Joutarou Kuujou|JoJo's Bizarre Adventure": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b4003-gWDSEGbeOAll.png",
-  "trouve": "Joutarou Kuujou / JoJo no Kimyou na Bouken (TV), JoJo no Kimyou na Bouken: Stardust Crusaders"
+  "trouve": "Joutarou Kuujou / JoJo no Kimyou na Bouken (TV), JoJo no Kimyou na Bouken: Stardust Crusaders",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Dio Brando|JoJo's Bizarre Adventure": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b4004-w0OtWuvjhftG.png",
-  "trouve": "Dio Brando / JoJo no Kimyou na Bouken (TV), JoJo no Kimyou na Bouken: Stardust Crusaders"
+  "trouve": "Dio Brando / JoJo no Kimyou na Bouken (TV), JoJo no Kimyou na Bouken: Stardust Crusaders",
+  "h": [
+   45,
+   85
+  ]
  },
  "perso|Senkuu Ishigami|Dr. Stone": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b124142-XUO1g7wRqkaT.png",
-  "trouve": "Senkuu Ishigami / Dr. STONE, Dr. STONE: STONE WARS"
+  "trouve": "Senkuu Ishigami / Dr. STONE, Dr. STONE: STONE WARS",
+  "h": [
+   25,
+   28
+  ]
  },
  "perso|Koro-sensei|Assassination Classroom": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b65643-jimrOw0RGtoB.png",
-  "trouve": "Koro-sensei / Ansatsu Kyoushitsu, Ansatsu Kyoushitsu 2nd Season"
+  "trouve": "Koro-sensei / Ansatsu Kyoushitsu, Ansatsu Kyoushitsu 2nd Season",
+  "h": [
+   55,
+   85
+  ]
  },
  "perso|Shinji Ikari|Evangelion": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89-ZtZhXkh1rITn.png",
-  "trouve": "Shinji Ikari / Shin Seiki Evangelion, Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni"
+  "trouve": "Shinji Ikari / Shin Seiki Evangelion, Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni",
+  "h": [
+   275,
+   51
+  ]
  },
  "perso|Asuka Langley Souryuu|Evangelion": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b94-d631a3Z2KPvd.png",
-  "trouve": "Asuka Langley Souryuu / Shin Seiki Evangelion, Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni"
+  "trouve": "Asuka Langley Souryuu / Shin Seiki Evangelion, Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni",
+  "h": [
+   15,
+   85
+  ]
  },
  "perso|Rei Ayanami|Evangelion": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/86-cA1zL7fyls8E.jpg",
-  "trouve": "Rei Ayanami / Shin Seiki Evangelion, Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni"
+  "trouve": "Rei Ayanami / Shin Seiki Evangelion, Shin Seiki Evangelion Movie: Air / Magokoro wo, Kimi ni",
+  "h": [
+   195,
+   52
+  ]
  },
  "perso|Thorfinn|Vinland Saga": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b10138-zOPrka0ddZOR.png",
-  "trouve": "Thorfinn Karlsefni / VINLAND SAGA, VINLAND SAGA SEASON 2"
+  "trouve": "Thorfinn Karlsefni / VINLAND SAGA, VINLAND SAGA SEASON 2",
+  "h": [
+   25,
+   50
+  ]
  },
  "perso|Shouyou Hinata|Haikyu!!": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b64769-WoWlCMLLgJ14.png",
-  "trouve": "Shouyou Hinata / Haikyuu!!, Haikyuu!! 2nd Season"
+  "trouve": "Shouyou Hinata / Haikyuu!!, Haikyuu!! 2nd Season",
+  "h": [
+   25,
+   85
+  ]
  },
  "perso|Tobio Kageyama|Haikyu!!": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b64771-BuCVs7B8bBdh.png",
-  "trouve": "Tobio Kageyama / Haikyuu!!, Haikyuu!! 2nd Season"
+  "trouve": "Tobio Kageyama / Haikyuu!!, Haikyuu!! 2nd Season",
+  "h": [
+   15,
+   67
+  ]
  },
  "perso|Tetsuya Kuroko|Kuroko's Basket": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b18769-1SOeKdgkjBef.png",
-  "trouve": "Tetsuya Kuroko / Ansatsu Kyoushitsu 2nd Season, Kuroko no Basket"
+  "trouve": "Tetsuya Kuroko / Ansatsu Kyoushitsu 2nd Season, Kuroko no Basket",
+  "h": [
+   205,
+   73
+  ]
  },
  "perso|Meguru Bachira|Blue Lock": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b162213-4czykzdxmWG6.png",
-  "trouve": "Meguru Bachira / Blue Lock, Blue Lock VS. U-20 JAPAN"
+  "trouve": "Meguru Bachira / Blue Lock, Blue Lock VS. U-20 JAPAN",
+  "h": [
+   55,
+   85
+  ]
  },
  "perso|Rimuru Tempest|Moi, quand je me réincarne en Slime": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b123962-eL9yGV0NLMF7.png",
-  "trouve": "Rimuru Tempest / Tensei Shitara Slime Datta Ken, Tensei Shitara Slime Datta Ken 2nd Season"
+  "trouve": "Rimuru Tempest / Tensei Shitara Slime Datta Ken, Tensei Shitara Slime Datta Ken 2nd Season",
+  "h": [
+   205,
+   44
+  ]
  },
  "perso|Ainz Ooal Gown|Overlord": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89103-ZsnA0r77GHsR.png",
-  "trouve": "Momonga / Overlord, Overlord II"
+  "trouve": "Momonga / Overlord, Overlord II",
+  "h": [
+   15,
+   56
+  ]
  },
  "perso|Megumin|KonoSuba": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89361-tq8PQQ4MmF0M.png",
-  "trouve": "Megumin / Kono Subarashii Sekai ni Shukufuku wo!, Kono Subarashii Sekai ni Shukufuku wo! 2"
+  "trouve": "Megumin / Kono Subarashii Sekai ni Shukufuku wo!, Kono Subarashii Sekai ni Shukufuku wo! 2",
+  "h": [
+   45,
+   64
+  ]
  },
  "perso|Aqua|KonoSuba": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b89362-ibkc0eoECaW1.png",
-  "trouve": "Aqua / Kono Subarashii Sekai ni Shukufuku wo!, Kono Subarashii Sekai ni Shukufuku wo! 2"
+  "trouve": "Aqua / Kono Subarashii Sekai ni Shukufuku wo!, Kono Subarashii Sekai ni Shukufuku wo! 2",
+  "h": [
+   205,
+   85
+  ]
  },
  "perso|Inuyasha|Inuyasha": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1353-xsZhvfi7IFzT.png",
-  "trouve": "Inuyasha / Inuyasha, Inuyasha: Kanketsu-hen"
+  "trouve": "Inuyasha / Inuyasha, Inuyasha: Kanketsu-hen",
+  "h": [
+   345,
+   68
+  ]
  },
  "perso|Sesshoumaru|Inuyasha": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b1358-oR7bIGfc5pnX.png",
-  "trouve": "Sesshoumaru / Inuyasha, Inuyasha: Kanketsu-hen"
+  "trouve": "Sesshoumaru / Inuyasha, Inuyasha: Kanketsu-hen",
+  "h": [
+   235,
+   44
+  ]
  },
  "perso|Illumi Zoldyck|Hunter x Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b57-pTFguojSOQZW.png",
-  "trouve": "Illumi Zoldyck / HUNTER×HUNTER (2011), HUNTER×HUNTER"
+  "trouve": "Illumi Zoldyck / HUNTER×HUNTER (2011), HUNTER×HUNTER",
+  "h": [
+   15,
+   40
+  ]
  },
  "perso|Kurapika|Hunter x Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png",
-  "trouve": "Kurapika / HUNTER×HUNTER (2011), HUNTER×HUNTER"
+  "trouve": "Kurapika / HUNTER×HUNTER (2011), HUNTER×HUNTER",
+  "h": [
+   45,
+   68
+  ]
  },
  "perso|Meruem|Hunter x Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b23277-EYmIxzL64Mji.png",
-  "trouve": "Meruem / HUNTER×HUNTER (2011), HUNTER×HUNTER"
+  "trouve": "Meruem / HUNTER×HUNTER (2011), HUNTER×HUNTER",
+  "h": [
+   255,
+   35
+  ]
  },
  "perso|Isaac Netero|Hunter x Hunter": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b14489-WgGsdlQJka65.jpg",
-  "trouve": "Isaac Netero / HUNTER×HUNTER (2011), HUNTER×HUNTER"
+  "trouve": "Isaac Netero / HUNTER×HUNTER (2011), HUNTER×HUNTER",
+  "h": [
+   355,
+   29
+  ]
  },
  "perso|Seiya Pegasus|Saint Seiya": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/2285.jpg",
-  "trouve": "Seiya / Saint Seiya, Saint Seiya: Meiou Hades Juuni Kyuu-hen"
+  "trouve": "Seiya / Saint Seiya, Saint Seiya: Meiou Hades Juuni Kyuu-hen",
+  "h": [
+   35,
+   61
+  ]
  },
  "perso|Momo Ayase|Dandadan": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b222594-24Jn7qlI5spH.png",
-  "trouve": "Momo Ayase / Dandadan, Dandadan 2nd Season"
+  "trouve": "Momo Ayase / Dandadan, Dandadan 2nd Season",
+  "h": [
+   335,
+   85
+  ]
  },
  "perso|Asuna Yuuki|Sword Art Online": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b36828-j5ib0adAzGMx.png",
-  "trouve": "Asuna Yuuki / Sword Art Online, Sword Art Online II"
+  "trouve": "Asuna Yuuki / Sword Art Online, Sword Art Online II",
+  "h": [
+   335,
+   38
+  ]
  },
  "titre|One Piece|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
-  "trouve": "ONE PIECE"
+  "trouve": "ONE PIECE",
+  "h": [
+   15,
+   85
+  ]
  },
  "titre|Fairy Tail|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b6702-KI4qgSMyI8Pm.png",
-  "trouve": "FAIRY TAIL"
+  "trouve": "FAIRY TAIL",
+  "h": [
+   355,
+   85
+  ]
  },
  "titre|Naruto|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20-dE6UHbFFg1A5.jpg",
-  "trouve": "NARUTO"
+  "trouve": "NARUTO",
+  "h": [
+   205,
+   85
+  ]
  },
  "titre|Bleach|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx269-d2GmRkJbMopq.png",
-  "trouve": "BLEACH"
+  "trouve": "BLEACH",
+  "h": [
+   35,
+   46
+  ]
  },
  "titre|Boruto|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97938-BnF6M5yTaNB1.jpg",
-  "trouve": "BORUTO: NARUTO NEXT GENERATIONS"
+  "trouve": "BORUTO: NARUTO NEXT GENERATIONS",
+  "h": [
+   355,
+   85
+  ]
  },
  "titre|Dragon Ball Z|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx813-ZhnFNOeCU5dQ.png",
-  "trouve": "Dragon Ball Z"
+  "trouve": "Dragon Ball Z",
+  "h": [
+   5,
+   85
+  ]
  },
  "titre|One Punch Man|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21087-B5DHjqZ3kW4b.jpg",
-  "trouve": "One Punch Man"
+  "trouve": "One Punch Man",
+  "h": [
+   5,
+   38
+  ]
  },
  "titre|Jujutsu Kaisen|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg",
-  "trouve": "Jujutsu Kaisen"
+  "trouve": "Jujutsu Kaisen",
+  "h": [
+   355,
+   55
+  ]
  },
  "titre|Demon Slayer|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101922-WBsBl0ClmgYL.jpg",
-  "trouve": "Kimetsu no Yaiba"
+  "trouve": "Kimetsu no Yaiba",
+  "h": [
+   215,
+   30
+  ]
  },
  "titre|Chainsaw Man|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx127230-DdP4vAdssLoz.png",
-  "trouve": "Chainsaw Man"
+  "trouve": "Chainsaw Man",
+  "h": [
+   215,
+   32
+  ]
  },
  "titre|Tokyo Ghoul|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20605-k665mVkSug8D.jpg",
-  "trouve": "Tokyo Ghoul"
+  "trouve": "Tokyo Ghoul",
+  "h": [
+   185,
+   50
+  ]
  },
  "titre|Death Note|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1535-kUgkcrfOrkUM.jpg",
-  "trouve": "DEATH NOTE"
+  "trouve": "DEATH NOTE",
+  "h": [
+   195,
+   25
+  ]
  },
  "titre|Code Geass|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1575-hsmWM2ydNm1m.jpg",
-  "trouve": "Code Geass: Hangyaku no Lelouch"
+  "trouve": "Code Geass: Hangyaku no Lelouch",
+  "h": [
+   75,
+   67
+  ]
  },
  "titre|Shingeki no Kyojin|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx16498-buvcRTBx4NSm.jpg",
-  "trouve": "Shingeki no Kyojin"
+  "trouve": "Shingeki no Kyojin",
+  "h": [
+   25,
+   85
+  ]
  },
  "titre|My Hero Academia|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21459-nYh85uj2Fuwr.jpg",
-  "trouve": "Boku no Hero Academia"
+  "trouve": "Boku no Hero Academia",
+  "h": [
+   55,
+   85
+  ]
  },
  "titre|Pokémon|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b527-t6dBVJ5OVcXK.png",
-  "trouve": "Pocket Monsters"
+  "trouve": "Pocket Monsters",
+  "h": [
+   205,
+   85
+  ]
  },
  "titre|Digimon Adventure|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx552-zad0ts5hylQJ.jpg",
-  "trouve": "Digimon Adventure"
+  "trouve": "Digimon Adventure",
+  "h": [
+   205,
+   85
+  ]
  },
  "titre|Yu-Gi-Oh! Duel Monsters|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx481-Qpqy1TQBOxZO.png",
-  "trouve": "Yu☆Gi☆Oh! Duel Monsters"
+  "trouve": "Yu☆Gi☆Oh! Duel Monsters",
+  "h": [
+   45,
+   85
+  ]
  },
  "titre|Beyblade|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b288-QLBdXz8n34yP.png",
-  "trouve": "Bakuten Shoot Beyblade"
+  "trouve": "Bakuten Shoot Beyblade",
+  "h": [
+   225,
+   85
+  ]
  },
  "titre|Captain Tsubasa|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b2116-ajWg3wcwvb2q.jpg",
-  "trouve": "Captain Tsubasa"
+  "trouve": "Captain Tsubasa",
+  "h": [
+   225,
+   85
+  ]
  },
  "titre|Blue Lock|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137822-U8naszP96vzC.png",
-  "trouve": "Blue Lock"
+  "trouve": "Blue Lock",
+  "h": [
+   225,
+   45
+  ]
  },
  "titre|Hunter x Hunter|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx136-gj0bbCpDNrKG.jpg",
-  "trouve": "HUNTER×HUNTER"
+  "trouve": "HUNTER×HUNTER",
+  "h": [
+   35,
+   61
+  ]
  },
  "titre|Sen to Chihiro no Kamikakushi|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199-sWefXJvXkDOb.jpg",
-  "trouve": "Sen to Chihiro no Kamikakushi"
+  "trouve": "Sen to Chihiro no Kamikakushi",
+  "h": [
+   5,
+   41
+  ]
  },
  "titre|Tonari no Totoro|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx523-fErBvxOHP7IX.jpg",
-  "trouve": "Tonari no Totoro"
+  "trouve": "Tonari no Totoro",
+  "h": [
+   35,
+   33
+  ]
  },
  "titre|Howl no Ugoku Shiro|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx431-o8Lj3XkjHm2k.jpg",
-  "trouve": "Howl no Ugoku Shiro"
+  "trouve": "Howl no Ugoku Shiro",
+  "h": [
+   195,
+   85
+  ]
  },
  "titre|Mononoke Hime|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx164-ySuGzCWVw2cL.jpg",
-  "trouve": "Mononoke-hime"
+  "trouve": "Mononoke-hime",
+  "h": [
+   15,
+   23
+  ]
  },
  "titre|Kimi no Na wa.|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21519-SUo3ZQuCbYhJ.png",
-  "trouve": "Kimi no Na wa."
+  "trouve": "Kimi no Na wa.",
+  "h": [
+   205,
+   85
+  ]
  },
  "titre|Koe no Katachi|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20954-sYRfE5jQRtSB.jpg",
-  "trouve": "Koe no Katachi"
+  "trouve": "Koe no Katachi",
+  "h": [
+   195,
+   85
+  ]
  },
  "titre|Solo Leveling|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151807-it355ZgzquUd.png",
-  "trouve": "Ore dake Level Up na Ken"
+  "trouve": "Ore dake Level Up na Ken",
+  "h": [
+   205,
+   64
+  ]
  },
  "titre|Sword Art Online|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11757-SxYDUzdr9rh2.jpg",
-  "trouve": "Sword Art Online"
+  "trouve": "Sword Art Online",
+  "h": [
+   195,
+   43
+  ]
  },
  "titre|Spy x Family|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140960-Kb6R5nYQfjmP.jpg",
-  "trouve": "SPY×FAMILY"
+  "trouve": "SPY×FAMILY",
+  "h": [
+   215,
+   55
+  ]
  },
  "titre|City Hunter|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1470-V0Zr2VOc8eoK.jpg",
-  "trouve": "City Hunter"
+  "trouve": "City Hunter",
+  "h": [
+   5,
+   30
+  ]
  },
  "titre|Meitantei Conan|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
-  "trouve": "Meitantei Conan"
+  "trouve": "Meitantei Conan",
+  "h": [
+   205,
+   35
+  ]
  },
  "titre|Bishoujo Senshi Sailor Moon|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx530-O8q6KpJ244Qk.jpg",
-  "trouve": "Bishoujo Senshi Sailor Moon"
+  "trouve": "Bishoujo Senshi Sailor Moon",
+  "h": [
+   15,
+   50
+  ]
  },
  "titre|Cardcaptor Sakura|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx232-ERyKCNNPJJeh.png",
-  "trouve": "Cardcaptor Sakura"
+  "trouve": "Cardcaptor Sakura",
+  "h": [
+   345,
+   60
+  ]
  },
  "titre|Saint Seiya|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/1254.jpg",
-  "trouve": "Saint Seiya"
+  "trouve": "Saint Seiya",
+  "h": [
+   215,
+   81
+  ]
  },
  "titre|Dragon Ball|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx223-scE5uJfXqqj8.png",
-  "trouve": "Dragon Ball"
+  "trouve": "Dragon Ball",
+  "h": [
+   45,
+   85
+  ]
  },
  "titre|Haikyu!!|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20464-ooZUyBe4ptp9.png",
-  "trouve": "Haikyuu!!"
+  "trouve": "Haikyuu!!",
+  "h": [
+   25,
+   85
+  ]
  },
  "titre|Kuroko no Basket|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx11771-uvr44RAwRxPw.jpg",
-  "trouve": "Kuroko no Basket"
+  "trouve": "Kuroko no Basket",
+  "h": [
+   215,
+   85
+  ]
  },
  "titre|Slam Dunk|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx170-cmD8A0vZsp6g.jpg",
-  "trouve": "SLAM DUNK"
+  "trouve": "SLAM DUNK",
+  "h": [
+   5,
+   85
+  ]
  },
  "titre|Black Clover|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
-  "trouve": "Black Clover"
+  "trouve": "Black Clover",
+  "h": [
+   35,
+   35
+  ]
  },
  "titre|Fullmetal Alchemist|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx121-zjmixZ428Mwv.png",
-  "trouve": "Hagane no Renkinjutsushi"
+  "trouve": "Hagane no Renkinjutsushi",
+  "h": [
+   5,
+   49
+  ]
  },
  "titre|Re:Zero kara Hajimeru Isekai Seikatsu|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21355-wRVUrGxpvIQQ.jpg",
-  "trouve": "Re:Zero kara Hajimeru Isekai Seikatsu"
+  "trouve": "Re:Zero kara Hajimeru Isekai Seikatsu",
+  "h": [
+   355,
+   85
+  ]
  },
  "titre|Kono Subarashii Sekai ni Shukufuku wo!|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21202-mPOr80AEjUcZ.png",
-  "trouve": "Kono Subarashii Sekai ni Shukufuku wo!"
+  "trouve": "Kono Subarashii Sekai ni Shukufuku wo!",
+  "h": [
+   215,
+   85
+  ]
  },
  "titre|Berserk|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx33-PSwfE5B0gejI.jpg",
-  "trouve": "Kenpuu Denki Berserk"
+  "trouve": "Kenpuu Denki Berserk",
+  "h": [
+   15,
+   33
+  ]
  },
  "titre|Vinland Saga|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101348-2fhDFPCuMNiz.jpg",
-  "trouve": "VINLAND SAGA"
+  "trouve": "VINLAND SAGA",
+  "h": [
+   5,
+   41
+  ]
  },
  "titre|Sousou no Frieren|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg",
-  "trouve": "Sousou no Frieren"
+  "trouve": "Sousou no Frieren",
+  "h": [
+   95,
+   67
+  ]
  },
  "titre|Kusuriya no Hitorigoto|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx161645-QLbzHXiYRgV2.jpg",
-  "trouve": "Kusuriya no Hitorigoto"
+  "trouve": "Kusuriya no Hitorigoto",
+  "h": [
+   5,
+   66
+  ]
  },
  "titre|Dandadan|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx171018-60q1B6GK2Ghb.jpg",
-  "trouve": "Dandadan"
+  "trouve": "Dandadan",
+  "h": [
+   355,
+   49
+  ]
  },
  "titre|Mob Psycho 100|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21507-6YUSbh2m0N1p.jpg",
-  "trouve": "Mob Psycho 100"
+  "trouve": "Mob Psycho 100",
+  "h": [
+   25,
+   53
+  ]
  },
  "titre|Cowboy Bebop|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1-GCsPm7waJ4kS.png",
-  "trouve": "Cowboy Bebop"
+  "trouve": "Cowboy Bebop",
+  "h": [
+   15,
+   85
+  ]
  },
  "titre|Samurai Champloo|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205-7tHVFu6dPBm9.png",
-  "trouve": "Samurai Champloo"
+  "trouve": "Samurai Champloo",
+  "h": [
+   5,
+   44
+  ]
  },
  "titre|Neon Genesis Evangelion|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx30-AI1zr74Dh4ye.jpg",
-  "trouve": "Shin Seiki Evangelion"
+  "trouve": "Shin Seiki Evangelion",
+  "h": [
+   5,
+   85
+  ]
  },
  "titre|Yakusoku no Neverland|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101759-8UR7r9MNVpz2.jpg",
-  "trouve": "Yakusoku no Neverland"
+  "trouve": "Yakusoku no Neverland",
+  "h": [
+   45,
+   37
+  ]
  },
  "titre|Made in Abyss|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97986-TQ7dCgbS3y5s.jpg",
-  "trouve": "Made in Abyss"
+  "trouve": "Made in Abyss",
+  "h": [
+   115,
+   25
+  ]
  },
  "titre|Ansatsu Kyoushitsu|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20755-dWrhs569YGUO.jpg",
-  "trouve": "Ansatsu Kyoushitsu"
+  "trouve": "Ansatsu Kyoushitsu",
+  "h": [
+   205,
+   63
+  ]
  },
  "titre|Great Teacher Onizuka|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx245-NcQAyTipUMeO.jpg",
-  "trouve": "GTO"
+  "trouve": "GTO",
+  "h": [
+   35,
+   85
+  ]
  },
  "titre|Kiseijuu: Sei no Kakuritsu|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20623-dUARfggnNDOe.jpg",
-  "trouve": "Kiseijuu: Sei no Kakuritsu"
+  "trouve": "Kiseijuu: Sei no Kakuritsu",
+  "h": [
+   225,
+   35
+  ]
  },
  "titre|Akira|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx47-4CR68arv452h.jpg",
-  "trouve": "AKIRA"
+  "trouve": "AKIRA",
+  "h": [
+   355,
+   78
+  ]
  },
  "titre|Koukaku Kidoutai|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21056-Lv2scuQyXusc.png",
-  "trouve": "Koukaku Kidoutai ARISE: ALTERNATIVE ARCHITECTURE"
+  "trouve": "Koukaku Kidoutai ARISE: ALTERNATIVE ARCHITECTURE",
+  "h": [
+   15,
+   85
+  ]
  },
  "titre|Tokyo Revengers|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx120120-cWDmnmeEntSe.jpg",
-  "trouve": "Tokyo Revengers"
+  "trouve": "Tokyo Revengers",
+  "h": [
+   5,
+   85
+  ]
  },
  "titre|Wind Breaker|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx163270-wboZJp0ybwVK.jpg",
-  "trouve": "WIND BREAKER"
+  "trouve": "WIND BREAKER",
+  "h": [
+   145,
+   30
+  ]
  },
  "titre|Kaijuu 8-gou|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx153288-25FBfFJzEQ5O.jpg",
-  "trouve": "Kaijuu 8-gou"
+  "trouve": "Kaijuu 8-gou",
+  "h": [
+   55,
+   22
+  ]
  },
  "titre|Shigatsu wa Kimi no Uso|": {
   "img": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20665-TLgkL8T8IRFd.png",
-  "trouve": "Shigatsu wa Kimi no Uso"
+  "trouve": "Shigatsu wa Kimi no Uso",
+  "h": [
+   35,
+   85
+  ]
  },
  "perso|Shiryuu Dragon|Saint Seiya": {
   "img": "https://s4.anilist.co/file/anilistcdn/character/large/b5922-DzYFLk6qzQif.png",
-  "trouve": "Shiryu / Saint Seiya"
+  "trouve": "Shiryu / Saint Seiya",
+  "h": [
+   175,
+   42
+  ]
  }
 }

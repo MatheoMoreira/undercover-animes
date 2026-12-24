@@ -88,12 +88,14 @@ export function lancer(S, paires) {
 
 // La roue désigne qui commence. Mr. White n'est jamais tiré : il n'aurait aucun indice à imiter.
 // Si possible, ce n'est pas la même personne qu'à la manche précédente.
+// Une fois sur deux, elle s'arrête tout près du bord : on croit qu'elle va basculer sur le voisin.
+const arretRoue = () => Math.random() < .5 ? .12 + Math.random() * .76 : Math.random() < .5 ? .05 + Math.random() * .05 : .9 + Math.random() * .05;
 function ouvrirRoue(S) {
   const v = vivants(S), avant = S.roue?.pid;
   let p = v.filter(j => j.role !== 'blanc'); if (p.length > 1) p = p.filter(j => j.pid !== avant);
   const pid = p[hasard(p.length)].pid;
   const f = S.ordre.filter(x => v.some(j => j.pid === x)), d = f.indexOf(pid);
-  Object.assign(S, { phase: 'roue', roue: { pid, noms: f, arret: .06 + Math.random() * .88, debut: Date.now() }, file: [...f.slice(d), ...f.slice(0, d)], tour: 0, votes: {}, candidats: null, sortie: null });
+  Object.assign(S, { phase: 'roue', roue: { pid, noms: f, arret: arretRoue(), debut: Date.now() }, file: [...f.slice(d), ...f.slice(0, d)], tour: 0, votes: {}, candidats: null, sortie: null });
 }
 function ouvrirVote(S) { Object.assign(S, { phase: 'vote', votes: {}, candidats: null }); }
 

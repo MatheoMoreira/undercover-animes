@@ -4,6 +4,7 @@ import PAIRES from './paires.js';
 import { creerHote, partieGardee } from './hote.js';
 import { rejoindre } from './reseau.js';
 import { chercher, candidats } from './anilist.js';
+import { teinter, trame, TEINTES } from './ambiance.js';
 import { MIN, POINTS, maxImposteurs, cleMot } from './moteur.js';
 
 /* ---------- État global et rendu ---------- */
@@ -14,9 +15,24 @@ const session = { lire: () => { try { return JSON.parse(sessionStorage.getItem('
 const nomGarde = () => localStorage.getItem('uc.nom') || '';
 const calme = matchMedia('(prefers-reduced-motion: reduce)');
 
+// La couleur de l'écran suit ce que tout le monde voit : qui parle, quel rôle est révélé, qui gagne.
+const NEUTRE = 252, ROLE_TEINTE = { civil: [212], undercover: [352], imposteurs: [352], blanc: [230, 8] };
+let scene = '';
+function ambiance(v, k) {
+  if (k === scene) return; scene = k;
+  document.documentElement.dataset.ecran = v?.phase || E.mode;
+  const de = pid => TEINTES[v.joueurs.find(j => j.pid === pid)?.teinte] ?? NEUTRE;
+  if (E.mode !== 'jeu') { if (E.mode === 'connexion') teinter(NEUTRE); return; }
+  if (v.phase === 'indices') teinter(de(v.parle));
+  else if (v.phase === 'sortie') teinter(...(ROLE_TEINTE[v.sortie.role] || [NEUTRE]));
+  else if (v.phase === 'fin') teinter(...ROLE_TEINTE[v.gagnant]);
+  else if (v.phase !== 'roue') teinter(de(v.pid));
+}
+
 // Un écran différent : fondu enchaîné. Le même écran : simple mise à jour, sans animation.
 function dessiner() {
   const v = E.v, k = [E.mode, v?.phase, v?.manche, v?.partie, v?.candidats?.join()].join('|');
+  ambiance(v, k + v?.parle + (v?.pid ?? ''));
   const faire = () => render(html`<${App} />`, racine);
   if (k !== cle && cle && document.startViewTransition && !calme.matches && document.visibilityState === 'visible') {
     cle = k; transition?.skipTransition();
@@ -100,7 +116,13 @@ const Regles = p => html`<${Dialogue} titre="Règles du jeu" ...${p}><h2>Comment
 /* ---------- Accueil ---------- */
 // Sur ordinateur, l'hôte est un écran commun : tout le monde joue et vote sur son téléphone.
 const surPC = matchMedia('(pointer: fine)').matches;
-const melange = PAIRES.filter(p => p.c === 'perso' && p.l === 1).flatMap(p => p.w).filter(w => w.img).sort(() => Math.random() - .5).slice(0, 3);
+const vitrine = PAIRES.filter(p => p.c === 'perso' && p.l === 1).flatMap(p => p.w).filter((w, i, t) => w.img && w.h && t.findIndex(x => x.img === w.img) === i).sort(() => Math.random() - .5).slice(0, 10);
+// Une case de manga coupée en deux : deux personnages, presque la même place. C'est tout le jeu.
+function Duel() {
+  const n = vitrine.length, [i, setI] = useState(0), a = vitrine[i % n], b = vitrine[(i + 1) % n];
+  useEffect(() => { teinter(...a.h); if (calme.matches) return; const m = setTimeout(() => setI(i + 2), 4200); return () => clearTimeout(m); }, [i]);
+  return html`<div class="duel" aria-hidden="true">${[a, b].map((w, k) => html`<div key=${k + w.img} class=${k ? 'droit' : 'gauche'}><img src=${w.img} alt="" referrerpolicy="no-referrer" draggable=${false} onError=${e => { e.target.style.visibility = 'hidden'; }} /></div>`)}</div>`;
+}
 function Accueil() {
   const lien = (location.hash.match(/^#([A-Za-z]{4})$/) || [])[1]?.toUpperCase();
   const [nom, setNom] = useState(nomGarde()), [code, setCode] = useState(lien || ''), [regles, setRegles] = useState(false);
@@ -108,7 +130,7 @@ function Accueil() {
   const garder = () => localStorage.setItem('uc.nom', n);
   const entrer = e => { e.preventDefault(); if (!n || code.length !== 4) return; garder(); demarrerInvite(code, n); };
   return html`<main class="ecran accueil">
-    <div class="eventail" aria-hidden="true">${melange.map(w => html`<img src=${w.img} alt="" referrerpolicy="no-referrer" onError=${e => e.target.classList.add('absente')} />`)}</div>
+    <${Duel} />
     <header><h1>Undercover</h1><p>${lien ? `Tu rejoins la partie ${lien}` : 'Édition animés'}</p></header>
     ${E.erreur && html`<p class="alerte" role="alert">${E.erreur}</p>`}
     <form onSubmit=${entrer}>
@@ -277,32 +299,48 @@ function Cartes({ v }) {
 }
 
 // La roue : mêmes données partout, donc même tirage et même arrêt sur tous les écrans.
-const TOURNE = 6200, ATTENTE = 500;
+const TOURNE = 7400, ATTENTE = 500;
 let son = null;
 function tic() { // Seul l'hôte fait du bruit, pour ne pas avoir dix téléphones qui cliquettent.
   try { son ??= new AudioContext(); if (son.state !== 'running') return; const o = son.createOscillator(), g = son.createGain(), t = son.currentTime; o.frequency.value = 900; g.gain.setValueAtTime(.12, t); g.gain.exponentialRampToValueAtTime(.001, t + .04); o.connect(g).connect(son.destination); o.start(t); o.stop(t + .05); } catch {}
 }
 function Roue({ v }) {
-  const { pid, noms, arret, ecoule } = v.roue, n = noms.length, part = 360 / n, disque = useRef(), [fini, setFini] = useState(false);
-  const j = v.joueurs.find(x => x.pid === pid), de0 = noms.map(p => v.joueurs.find(x => x.pid === p));
+  const { pid, noms, arret, ecoule } = v.roue, plateau = useRef(), disque = useRef(), aiguille = useRef(), [fini, setFini] = useState(false), [vise, setVise] = useState(null);
+  // À peu de joueurs, chacun a plusieurs parts : la roue reste pleine et le tirage reste équitable.
+  const parts = Array(noms.length < 5 ? 3 : noms.length < 8 ? 2 : 1).fill(noms).flat(), n = parts.length, part = 360 / n;
+  const qui = p => v.joueurs.find(x => x.pid === p), j = qui(pid), centre = qui(fini ? pid : vise) || qui(noms[0]);
   useEffect(() => {
-    const debut = performance.now() - ecoule + ATTENTE, but = 360 * 7 - (noms.indexOf(pid) + arret) * part; let img, avant = null;
-    const poser = a => { if (disque.current) disque.current.style.transform = `rotate(${a}deg)`; };
-    if (calme.matches) { poser(but); const m = setTimeout(() => setFini(true), 1200); return () => clearTimeout(m); }
+    const debut = performance.now() - ecoule + ATTENTE, but = 360 * 6 - (noms.indexOf(pid) + arret) * part;
+    let img, minuteur, avant = null, peint = 0, coup = 0, dernier = 0;
+    const conclure = () => { setFini(true); teinter(TEINTES[j.teinte]); navigator.vibrate?.(pid === v.pid ? [80, 60, 160] : 40); };
+    const poser = (a, zoom, plie) => { if (!disque.current) return; disque.current.style.transform = `rotate(${a}deg)`; plateau.current.style.transform = `scale(${zoom})`; aiguille.current.style.transform = `rotate(${plie}deg)`; };
+    if (calme.matches) { poser(but, 1, 0); minuteur = setTimeout(conclure, 1200); return () => clearTimeout(minuteur); }
     const pas = t => {
-      const x = Math.min(1, Math.max(0, (t - debut) / TOURNE)), a = but * (1 - (1 - x) ** 3.6), cran = Math.floor(a / part);
-      poser(a);
-      if (avant !== null && cran !== avant) { navigator.vibrate?.(8); if (v.hote) tic(); } avant = cran;
-      if (x < 1) img = requestAnimationFrame(pas); else { img = setTimeout(() => { setFini(true); navigator.vibrate?.(pid === v.pid ? [80, 60, 160] : 40); }, 350); }
+      const x = Math.min(1, Math.max(0, (t - debut) / TOURNE)), a = but * (1 - (1 - x) ** 4), cran = Math.floor(a / part);
+      if (cran !== avant) {
+        const p = parts[(((-cran - 1) % n) + n) % n];
+        if (t - peint > 120 || x > .6) { peint = t; setVise(p); teinter(TEINTES[qui(p)?.teinte] ?? NEUTRE); }
+        if (avant !== null) { coup = -26; navigator.vibrate?.(8); if (v.hote) tic(); }
+        avant = cran;
+      }
+      coup *= Math.exp(-(t - (dernier || t)) / 90); dernier = t; // la languette plie sur chaque clou puis revient
+      const z = Math.max(0, (x - .5) / .5); // l'image se resserre sur l'aiguille pendant les derniers crans
+      poser(a, 1 + .42 * z * z * (3 - 2 * z), coup);
+      if (x < 1) img = requestAnimationFrame(pas);
+      else minuteur = setTimeout(() => { plateau.current.style.transition = 'transform .9s var(--courbe)'; poser(a, 1, 0); conclure(); }, 700);
     };
     img = requestAnimationFrame(pas);
-    return () => { cancelAnimationFrame(img); clearTimeout(img); };
+    return () => { cancelAnimationFrame(img); clearTimeout(minuteur); };
   }, []);
-  const pt = d => { const r = d * Math.PI / 180; return `${(100 * Math.sin(r)).toFixed(3)} ${(-100 * Math.cos(r)).toFixed(3)}`; };
+  const pt = (d, r = 100) => { const x = d * Math.PI / 180; return `${(r * Math.sin(x)).toFixed(3)} ${(-r * Math.cos(x)).toFixed(3)}`; };
   return html`<main class="ecran roue ${fini ? 'finie' : ''}"><header><h1 role="status">${fini ? (pid === v.pid ? 'Tu commences' : `${j?.nom} commence`) : 'Qui commence ?'}</h1></header>
-    <div class="plateau" aria-hidden="true"><svg class="aiguille" viewBox="0 0 24 22"><path d="M3 2h18a1.5 1.5 0 0 1 1.3 2.2l-9 15.5a1.5 1.5 0 0 1-2.6 0l-9-15.5A1.5 1.5 0 0 1 3 2Z"/></svg>
-      <svg class="disque" ref=${disque} viewBox="-100 -100 200 200">${de0.map((x, i) => x && html`<g key=${x.pid} data-teinte=${x.teinte} class=${x.pid === pid ? 'elu' : ''}><path d="M0 0L${pt(i * part)}A100 100 0 0 1 ${pt((i + 1) * part)}Z" />
-        <text transform="rotate(${(i + .5) * part - 90}) translate(92 0)" text-anchor="end" dominant-baseline="central" font-size=${n > 11 ? 8 : 11}>${x.nom.length > 11 ? x.nom.slice(0, 10) + '…' : x.nom}</text></g>`)}</svg></div></main>`;
+    <div class="plateau" ref=${plateau} aria-hidden="true">
+      <svg class="aiguille" ref=${aiguille} viewBox="0 0 24 40"><path d="M12 40 3.500 13a9 9 0 1 1 17 0Z"/><circle cx="12" cy="10" r="3.400"/></svg>
+      <svg class="disque" ref=${disque} viewBox="-108 -108 216 216"><circle class="jante" r="107" /><circle class="fondroue" r="100.5" />
+        ${parts.map((p, i) => { const x = qui(p); return x && html`<g key=${i} data-teinte=${x.teinte} class="${p === pid ? 'elu' : ''} ${i % 2 ? 'pair' : ''}"><path d="M0 0L${pt(i * part)}A100 100 0 0 1 ${pt((i + 1) * part)}Z" />
+          <text transform="rotate(${(i + .5) * part - 90}) translate(93 0)" text-anchor="end" dominant-baseline="central" font-size=${n > 13 ? 8 : 10}>${x.nom.length > 9 ? x.nom.slice(0, 8) + '…' : x.nom}</text></g>`; })}
+        ${parts.map((p, i) => { const [cx, cy] = pt(i * part, 103.5).split(' '); return html`<circle key=${'c' + i} class="clou" cx=${cx} cy=${cy} r="1.700" />`; })}</svg>
+      <div class="moyeu" data-teinte=${centre?.teinte}><span>${centre && [...centre.nom][0].toUpperCase()}</span></div></div></main>`;
 }
 
 const Rappel = ({ v, j }) => { const g = geres(v).find(g => j?.local ? g.pid === j.pid : g.pid === v.pid); return g?.carte && html`<${Carte} key=${g.pid} petite c=${g.carte} nom=${g.j.local ? g.j.nom : ''} />`; };
@@ -362,7 +400,7 @@ const ECRANS = { salon: Salon, cartes: Cartes, roue: Roue, indices: Indices, vot
 function Jeu() {
   const v = E.v, [regles, setRegles] = useState(false), [part, setPart] = useState(false), Ecran = ECRANS[v.phase];
   const enPartie = v.phase !== 'salon' && v.phase !== 'fin', moi = v.joueurs.find(j => j.pid === v.pid);
-  return html`<nav class="barre"><span>${v.phase === 'salon' ? 'Undercover' : v.code}</span><span class="discret">${enPartie ? `Manche ${v.manche}` : ''}</span><span class="droite"><button class="lien" onClick=${() => setRegles(true)}>Règles</button><button class="lien" onClick=${() => setPart(true)}>Quitter</button></span></nav>
+  return html`<nav class="barre"><span class="marque"><img src="icone.svg" alt="" width="28" height="28" /><span>${v.phase === 'salon' ? 'Undercover' : v.code}${enPartie && html`<small>Manche ${v.manche}</small>`}</span></span><span class="discret">${enPartie ? `Manche ${v.manche}` : ''}</span><span class="droite"><button class="lien" onClick=${() => setRegles(true)}>Règles</button><button class="lien" onClick=${() => setPart(true)}>Quitter</button></span></nav>
     ${E.lien && html`<p class="bandeau" role="status">${(RAISON[E.lien.e] || RAISON.coupure).join('. ')}</p>`}
     ${enPartie && moi && !moi.mj && !moi.vivant && !(v.sortie?.pid === v.pid) && html`<p class="bandeau neutre">${moi.enJeu ? 'Tu es éliminé. Regarde la suite sans rien dire.' : 'Partie en cours, tu joueras à la prochaine.'}</p>`}
     <${Ecran} key=${v.phase + v.manche + v.partie + (v.candidats || '')} v=${v} />
@@ -373,6 +411,7 @@ function Jeu() {
 function App() { return E.mode === 'jeu' ? html`<${Jeu} />` : E.mode === 'connexion' ? html`<${Connexion} />` : html`<${Accueil} />`; }
 
 /* ---------- Départ ---------- */
+trame(document.getElementById('trame'));
 const s = session.lire(), lienCode = (location.hash.match(/^#([A-Za-z]{4})$/) || [])[1]?.toUpperCase();
 if (s?.role === 'hote' && partieGardee()) demarrerHote({ reprendre: true });
 else if (s?.role === 'invite' && nomGarde() && (!lienCode || lienCode === s.code)) demarrerInvite(s.code, nomGarde());
