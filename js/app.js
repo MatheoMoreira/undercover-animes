@@ -363,7 +363,7 @@ function Salon({ v }) {
   const partager = async () => { try { if (navigator.share && matchMedia('(pointer:coarse)').matches) await navigator.share({ url }); else { await navigator.clipboard.writeText(url); setCopie(true); setTimeout(() => setCopie(false), 1800); } } catch {} };
   const manque = MIN - n, attendMj = v.mj && !v.mj.pret;
   const lancer = v.chef && html`<div class="actions"><${Bouton} disabled=${manque > 0 || v.nbPaires === 0 || attendMj} onClick=${() => agir({ t: 'lancer' })}>${manque > 0 ? `Encore ${manque} joueur${manque > 1 ? 's' : ''}` : attendMj ? 'Personnages à choisir' : 'Lancer la partie'}<//></div>`;
-  const total = v.roles && html`<p class="discret">${v.roles.uc} Undercover${v.roles.mw ? `, ${v.roles.mw} Mr. White` : ''}. ${v.tours} tour${v.tours > 1 ? 's' : ''} d’indices, ${v.unVote ? 'un seul vote' : 'plusieurs votes'}${v.r.oral ? '' : ', à l’écrit'}.${v.r.tournoi ? ' Tournoi en 5 parties.' : ''}</p>`;
+  const total = v.joueurs.length > 0 && html`<p class="discret">${v.roles.uc} Undercover${v.roles.mw ? `, ${v.roles.mw} Mr. White` : ''}. ${v.tours} tour${v.tours > 1 ? 's' : ''} d’indices, ${v.unVote ? 'un seul vote' : 'plusieurs votes'}${v.r.oral ? '' : ', à l’écrit'}.${v.r.tournoi ? ' Tournoi en 5 parties.' : ''}</p>`;
   if (!v.hote) return html`<main class="ecran"><header><h1>Tu es dans la partie</h1><p>${v.chef ? 'Lance quand tout le monde est là.' : 'L’hôte va bientôt lancer.'}</p></header><${Joueurs} v=${v} etat=${j => j.score ? `${j.score} pts` : ''} />${total}<${Maitre} v=${v} />${!v.mj && html`<${Ajouts} v=${v} />`}<${Souvenirs} v=${v} />${lancer}</main>`;
   return html`<main class="ecran salon">
     <section class="invitation"><p>${v.hotePid == null ? 'Scannez tous avec votre téléphone' : 'Scanne pour rejoindre'}</p><${QR} texte=${url} /><div class="grandcode" aria-label="Code ${v.code}">${v.code}</div>
@@ -510,7 +510,7 @@ function Indices({ v }) {
 // Le pari vient avant le vote, une seule fois par partie. On peut parier sur soi : personne ne sait s'il est Undercover.
 function Pari({ v, g }) {
   const [c, setC] = useState(null), options = v.joueurs.filter(j => j.enJeu);
-  return html`<header><h1>Ton pari secret</h1><p>${g.j.local ? `${g.j.nom}, qui` : 'Qui'} est ${v.roles?.uc === 0 ? 'Mr. White' : 'l’Undercover'} ? +${PARI} points si tu as raison, −${MALUS} sinon.</p></header>
+  return html`<header><h1>Ton pari secret</h1><p>${g.j.local ? `${g.j.nom}, qui` : 'Qui'} est ${v.roles.uc === 0 ? 'Mr. White' : 'l’Undercover'} ? +${PARI} points si tu as raison, −${MALUS} sinon.</p></header>
     <div class="choix" role="radiogroup" aria-label="Joueurs">${options.map(j => html`<button key=${j.pid} role="radio" aria-checked=${c === j.pid} onClick=${() => setC(j.pid)}><${Avatar} j=${j} /><span class="nom">${j.pid === g.pid ? 'Moi' : j.nom}</span><i aria-hidden="true"></i></button>`)}</div>
     <div class="actions"><${Bouton} disabled=${c == null} onClick=${() => agir({ t: 'pari', pour: c }, g.pid)}>Parier<//><button class="lien discret" onClick=${() => agir({ t: 'pari', pour: 0 }, g.pid)}>Pas de pari</button></div>`;
 }

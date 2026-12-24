@@ -1,7 +1,7 @@
 // Règles du jeu. Aucun accès au réseau ni à l'écran : tout passe par un état `S`,
 // que seul l'hôte possède, et par `vue()`, qui ne donne à chacun que ce qu'il a le droit de voir.
 const COULEURS = 10;
-export const POINTS = { civil: 2, undercover: 10, blanc: 6 };
+export const POINTS = { civil: 2, undercover: 4, blanc: 5 };
 export const MIN = 3, MAX = 16, PARI = 2, MALUS = 1, TOURNOI = 5;
 export const DEFAUTS = { auto: true, uc: 1, mw: 0, cats: ['perso', 'titre', 'univers', 'ajout'], tout: false, exclus: [], tours: 2, unVote: true, oral: true, tempsIndice: 30, tempsDebat: 90, depouillement: true, pari: true, tournoi: false, theme: 'manga' };
 
@@ -251,7 +251,7 @@ export function vue(S, pid, chef = false) {
       pid: j.pid, nom: j.nom, teinte: j.teinte, enLigne: j.enLigne, local: j.local, score: j.score, gain: fin ? j.gain : 0, enJeu: j.enJeu, vivant: j.vivant,
       mj: j.pid === S.mj, role: fin || mj || (j.enJeu && !j.vivant) ? j.role : null, vu: j.vu, aVote: j.pid in S.votes, pret: !!S.prets[j.pid], pariGagne: fin && !!j.pariGagne, pariPerdu: fin && !!j.pariPerdu,
     })),
-    roles: S.joueurs.length ? roles(S) : null,
+    roles: roles(S),
     mj: S.mj == null ? null : { pid: S.mj, pret: !!S.mjPaire }, choix: mj && S.mjPaire ? { civil: carteDe(S.mjPaire.civil), undercover: carteDe(S.mjPaire.undercover) } : null,
     carte: S.phase === 'salon' ? null : carte(S, moi),
     roue: S.phase === 'roue' ? { pid: S.roue.pid, noms: S.roue.noms, arret: S.roue.arret, ecoule: Math.max(0, Date.now() - S.roue.debut) } : null,

@@ -43,8 +43,8 @@ test('égalité : second vote limité, puis personne ne sort', () => {
 test('Mr. White devine et gagne seul', () => {
   const S = partie(5, { uc: 1, mw: 1 }); cartes(S); depart(S); indices(S); const b = S.joueurs.find(j => j.role === 'blanc');
   eliminer(S, b.pid); M.agir(S, 1, { t: 'continuer' }, true); assert.equal(S.phase, 'sortie', 'doit attendre son essai');
-  M.agir(S, b.pid, { t: 'deviner', mot: S.paire.civil.n.toUpperCase() }); assert.equal(S.gagnant, 'blanc'); assert.equal(b.score, 6);
-  assert.equal(S.joueurs.reduce((s, j) => s + j.score, 0), 6);
+  M.agir(S, b.pid, { t: 'deviner', mot: S.paire.civil.n.toUpperCase() }); assert.equal(S.gagnant, 'blanc'); assert.equal(b.score, M.POINTS.blanc);
+  assert.equal(S.joueurs.reduce((s, j) => s + j.score, 0), M.POINTS.blanc);
 });
 test('comparaison des mots', () => {
   const [n, b] = P[0].w; assert.ok(M.bonMot('narutó', n, b)); assert.ok(M.bonMot('Narutoo', n, b)); assert.ok(!M.bonMot('Boruto', n, b)); assert.ok(!M.bonMot('', n, b)); assert.ok(M.bonMot('deathnote', { n: 'Death Note' }));
@@ -88,7 +88,7 @@ test('deux tours d’indices puis vote', () => { const S = partie(4); cartes(S);
 test('un départ au second tour garde le bon orateur', () => { const S = partie(6); cartes(S); depart(S); for (let i = 0; i < 8; i++) M.agir(S, M.orateur(S), { t: 'indice', tour: S.tour }); const suivant = M.orateur(S); M.retirer(S, S.file[0]); if (S.phase === 'indices') { assert.equal(M.orateur(S), suivant); assert.equal(Math.floor(S.tour / S.file.length), 1); } });
 test('un seul vote termine la partie', () => {
   for (const bon of [true, false]) { const S = partie(5, { uc: 1, mw: 1 }); cartes(S); depart(S); indices(S); const c = S.joueurs.find(j => j.role === (bon ? 'undercover' : 'civil')); eliminer(S, c.pid); M.agir(S, 1, { t: 'continuer' }, true);
-    assert.equal(S.phase, 'fin'); assert.equal(S.gagnant, bon ? 'civil' : 'imposteurs'); assert.equal(S.joueurs.reduce((s, j) => s + j.score, 0), bon ? 6 : 16); }
+    assert.equal(S.phase, 'fin'); assert.equal(S.gagnant, bon ? 'civil' : 'imposteurs'); assert.equal(S.joueurs.reduce((s, j) => s + j.score, 0), bon ? 6 : 9); }
 });
 test('minuteurs : indices puis débat', () => {
   const S = partie(4); cartes(S); depart(S); M.agir(S, null, { t: 'temps' }, true); assert.equal(S.tour, 0, 'pas avant l’heure');
@@ -124,3 +124,4 @@ test('sans limite de temps : pas de chrono, le débat attend les joueurs', () =>
   const S = partie(4); Object.assign(S.reglages, { tempsIndice: 0, tempsDebat: 0 }); cartes(S); depart(S); assert.equal(M.vue(S, 1).reste, null); indices(S, true); assert.equal(S.phase, 'debat'); assert.equal(S.echeance, null);
   M.agir(S, null, { t: 'temps' }, true); assert.equal(S.phase, 'debat'); S.joueurs.forEach(j => M.agir(S, j.pid, { t: 'pret' })); assert.equal(S.phase, 'vote');
 });
+test('salon vide : les rôles sont toujours définis', () => { for (const auto of [true, false]) { const S = M.nouvelEtat('V'); S.reglages.auto = auto; assert.deepEqual(M.vue(S, null, true).roles, { uc: 1, mw: 0 }); } });

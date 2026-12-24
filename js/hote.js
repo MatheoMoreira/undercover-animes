@@ -34,6 +34,12 @@ export function creerHote({ nom, photo, reprendre }, maj, surPhotos, surEmoji) {
   // Une partie gardée d'une ancienne version n'a pas tous les champs.
   const neuf = M.nouvelEtat(S.code); for (const k in neuf) S[k] ??= neuf[k];
   if (!reprendre) try { Object.assign(S, { stats: JSON.parse(localStorage.getItem('uc.stats')) || {}, historique: JSON.parse(localStorage.getItem('uc.historique')) || [] }); } catch {}
+  // Nouvelle partie : on repart des derniers réglages choisis sur cet appareil.
+  if (!reprendre) try {
+    const r = JSON.parse(localStorage.getItem('uc.reglages')) || {};
+    for (const k in M.DEFAUTS) if (k !== 'exclus' && typeof r[k] === typeof M.DEFAUTS[k] && Array.isArray(r[k]) === Array.isArray(M.DEFAUTS[k])) S.reglages[k] = r[k];
+    if (r.vuAjout) S.reglages.vuAjout = true;
+  } catch {}
   if (S.echeance) S.echeance = Math.max(S.echeance, Date.now() + 15000); // le temps que les téléphones reviennent
   S.ajouts ??= []; S.mj ??= null; S.reglages.exclus ??= lireExclus(); for (const k in M.DEFAUTS) S.reglages[k] ??= M.DEFAUTS[k]; if (!S.reglages.cats.includes('ajout') && !S.reglages.vuAjout) S.reglages.cats.push('ajout'); S.reglages.vuAjout = true;
   const toutes = () => [...PAIRES, ...S.ajouts.filter(a => a.etat === 'ok').map(a => ({ c: 'ajout', l: 1, w: a.w }))];
@@ -114,7 +120,7 @@ export function creerHote({ nom, photo, reprendre }, maj, surPhotos, surEmoji) {
     agir(a, pid = S.hote) { agir(pid, a, true); diffuser(); },
     emoji(e) { if (S.hote != null) emoji(S.hote, e); },
     effacer() { S.stats = {}; S.historique = []; diffuser(); },
-    regler(r) { Object.assign(S.reglages, r); diffuser(); },
+    regler(r) { Object.assign(S.reglages, r); try { localStorage.setItem('uc.reglages', JSON.stringify({ ...S.reglages, exclus: undefined })); } catch {} diffuser(); },
     ajouterLocal(n) { M.ajouter(S, { nom: n, local: true }); diffuser(); },
     photo(pid, p) { poserPhoto(pid, p); diffuser(); },
     jouer(n, p) { if (S.hote != null) { M.retirer(S, S.hote); S.hote = null; } else { S.hote = M.ajouter(S, { nom: n })?.pid ?? null; if (p) poserPhoto(S.hote, p); } diffuser(); },

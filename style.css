@@ -339,3 +339,4 @@ button.ligne { width: 100%; text-align: left; }
 @media (prefers-reduced-motion: reduce) { [data-theme=sakura] #trame { animation: none; } }
 .ecran > dialog { width: min(440px, calc(100vw - 32px)); }
 .gain.perte { color: var(--undercover); }
+.reactions, .reactions button, #pluie { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
