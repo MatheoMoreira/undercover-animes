@@ -2,7 +2,7 @@
 // que seul l'hôte possède, et par `vue()`, qui ne donne à chacun que ce qu'il a le droit de voir.
 const COULEURS = 10;
 export const POINTS = { civil: 2, undercover: 10, blanc: 6 };
-export const MIN = 3, MAX = 16, PARI = 2, TOURNOI = 5;
+export const MIN = 3, MAX = 16, PARI = 2, MALUS = 1, TOURNOI = 5;
 export const DEFAUTS = { auto: true, uc: 1, mw: 0, cats: ['perso', 'titre', 'univers', 'ajout'], tout: false, exclus: [], tours: 2, unVote: true, oral: true, tempsIndice: 30, tempsDebat: 90, depouillement: true, pari: true, tournoi: false, theme: 'manga' };
 
 const hasard = n => Math.floor(Math.random() * n);
@@ -113,7 +113,6 @@ function ouvrirRoue(S) {
 const armer = (S, secondes) => { S.echeance = secondes ? Date.now() + secondes * 1000 : null; };
 function ouvrirVote(S) { Object.assign(S, { phase: 'vote', votes: {}, candidats: null, echeance: null }); }
 function ouvrirDebat(S) {
-  if (!S.reglages.tempsDebat) return ouvrirVote(S);
   Object.assign(S, { phase: 'debat', prets: {} }); armer(S, S.reglages.tempsDebat);
 }
 const tousPrets = S => { const v = vivants(S).filter(j => !j.local); if (v.length && v.every(j => S.prets[j.pid])) ouvrirVote(S); };
@@ -159,7 +158,8 @@ function finir(S, gagnant) {
       : j.role === 'undercover' ? ucVivant : j.role === 'blanc' && j.vivant;
     const cible = S.paris[j.pid] && trouver(S, S.paris[j.pid]);
     j.pariGagne = !!cible && cible.role === (avecUc ? 'undercover' : 'blanc');
-    j.gain = (gagne ? POINTS[j.role] : 0) + (j.pariGagne ? PARI : 0); j.score += j.gain;
+    j.pariPerdu = !!cible && !j.pariGagne; // la personne visée est partie : ni bonus ni malus
+    j.gain = (gagne ? POINTS[j.role] : 0) + (j.pariGagne ? PARI : j.pariPerdu ? -MALUS : 0); j.score += j.gain;
     const s = S.stats[j.nom.toLowerCase()] ??= { nom: j.nom, parties: 0, victoires: 0, imposteur: 0, menteur: 0, elimine: 0, paris: 0, points: 0 };
     s.nom = j.nom; s.parties++; s.points += j.gain; if (gagne) s.victoires++; if (!j.vivant) s.elimine++; if (j.pariGagne) s.paris++;
     if (j.role !== 'civil') { s.imposteur++; if (gagne) s.menteur++; }
@@ -249,7 +249,7 @@ export function vue(S, pid, chef = false) {
     code: S.code, phase: S.phase, manche: S.manche, partie: S.partie, pid: moi?.pid ?? null, chef,
     joueurs: S.joueurs.map(j => ({
       pid: j.pid, nom: j.nom, teinte: j.teinte, enLigne: j.enLigne, local: j.local, score: j.score, gain: fin ? j.gain : 0, enJeu: j.enJeu, vivant: j.vivant,
-      mj: j.pid === S.mj, role: fin || mj || (j.enJeu && !j.vivant) ? j.role : null, vu: j.vu, aVote: j.pid in S.votes, pret: !!S.prets[j.pid], pariGagne: fin && !!j.pariGagne,
+      mj: j.pid === S.mj, role: fin || mj || (j.enJeu && !j.vivant) ? j.role : null, vu: j.vu, aVote: j.pid in S.votes, pret: !!S.prets[j.pid], pariGagne: fin && !!j.pariGagne, pariPerdu: fin && !!j.pariPerdu,
     })),
     roles: S.joueurs.length ? roles(S) : null,
     mj: S.mj == null ? null : { pid: S.mj, pret: !!S.mjPaire }, choix: mj && S.mjPaire ? { civil: carteDe(S.mjPaire.civil), undercover: carteDe(S.mjPaire.undercover) } : null,

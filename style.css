@@ -338,3 +338,4 @@ button.ligne { width: 100%; text-align: left; }
 [data-theme=cyberpunk] h1 { text-shadow: 1px 0 #ff2bd6, -1px 0 #00e5ff; } [data-theme=cyberpunk] .revele, [data-theme=cyberpunk] .scene h1 { text-shadow: none; }
 @media (prefers-reduced-motion: reduce) { [data-theme=sakura] #trame { animation: none; } }
 .ecran > dialog { width: min(440px, calc(100vw - 32px)); }
+.gain.perte { color: var(--undercover); }

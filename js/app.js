@@ -5,7 +5,7 @@ import { creerHote, partieGardee } from './hote.js';
 import { rejoindre } from './reseau.js';
 import { chercher, candidats } from './anilist.js';
 import { teinter, trame, TEINTES } from './ambiance.js';
-import { MIN, POINTS, PARI, maxImposteurs, cleMot } from './moteur.js';
+import { MIN, POINTS, PARI, MALUS, maxImposteurs, cleMot } from './moteur.js';
 
 /* ---------- État global et rendu ---------- */
 const racine = document.getElementById('app');
@@ -83,6 +83,10 @@ function dire(t) {
   if (!hote || !voixActive()) return;
   try { const u = new SpeechSynthesisUtterance(t); u.lang = 'fr-FR'; const f = speechSynthesis.getVoices().filter(x => /^fr/i.test(x.lang)); u.voice = f.find(x => x.lang.replace('_', '-') === 'fr-FR') || f[0] || null; u.rate = 1.05; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch {}
 }
+// Les bruitages (roue, chrono, révélation) se coupent à part de la voix. Les deux réglages restent sur cet appareil.
+const sonsActifs = () => localStorage.getItem('uc.sons') !== 'non';
+const Audio = () => html`${'speechSynthesis' in window && html`<${Interrupteur} actif=${voixActive()} onChange=${x => { localStorage.setItem('uc.voix', x ? 'oui' : 'non'); if (x) dire('La voix est activée.'); else speechSynthesis.cancel(); dessiner(); }}>Voix qui annonce les étapes<//>`}
+  <${Interrupteur} actif=${sonsActifs()} onChange=${x => { localStorage.setItem('uc.sons', x ? 'oui' : 'non'); if (x) tic(); dessiner(); }}>Sons<//>`;
 let annonce = null;
 function annoncer(v) {
   const k = [v.phase, v.partie, v.manche, v.tour, v.candidats?.join()].join('|'), avant = annonce; annonce = k;
@@ -159,7 +163,7 @@ const Regles = p => html`<${Dialogue} titre="Règles du jeu" ...${p}><h2>Comment
   <p>Tout le monde reçoit le même mot, sauf les <b>Undercover</b> qui en ont un très proche, et <b>Mr. White</b> qui n’en a aucun. Personne ne sait s’il est Civil ou Undercover.</p>
   <ol><li>La roue désigne qui commence.</li><li>Chacun donne un indice sur son mot, à l’oral ou à l’écrit, sans être trop précis. On fait deux tours, ou plus selon les réglages.</li><li>On débat, puis on vote sur son téléphone. On peut voter blanc.</li><li>Le plus cité sort et son rôle est révélé. En cas d’égalité, on revote entre eux.</li><li>Mr. White éliminé a un essai pour deviner le mot des Civils.</li></ol>
   <p>Avec un seul vote, les Civils gagnent s’ils sortent un imposteur, sinon ce sont les imposteurs. Avec plusieurs votes, il faut sortir tous les imposteurs avant qu’il ne reste qu’un Civil.</p>
-  <p class="discret">Points : Civil ${POINTS.civil}, Mr. White ${POINTS.blanc}, Undercover ${POINTS.undercover}. Un pari secret réussi rapporte ${PARI} points de plus.</p>
+  <p class="discret">Points : Civil ${POINTS.civil}, Mr. White ${POINTS.blanc}, Undercover ${POINTS.undercover}. Pari secret : ${PARI} points de plus s’il est bon, ${MALUS} de moins s’il est raté.</p>
   <${Bouton} onClick=${p.fermer}>Compris<//><//>`;
 
 /* ---------- Accueil ---------- */
@@ -378,8 +382,10 @@ function Salon({ v }) {
         <${Pas} nom="Tours d’indices avant le vote" val=${v.tours} min=${1} max=${4} set=${tours => hote.regler({ tours })} />
         <${Interrupteur} actif=${r.unVote} onChange=${unVote => hote.regler({ unVote })}>Un seul vote, puis fin de partie<//>
         <${Options} nom="Indices" val=${r.oral} choix=${{ true: 'Indices à l’oral', false: 'À l’écrit' }} set=${k => hote.regler({ oral: k === 'true' })} />
-        <${Cran} nom="Temps par indice" val=${r.tempsIndice} liste=${[0, 15, 30, 45, 60, 90]} set=${tempsIndice => hote.regler({ tempsIndice })} />
-        <${Cran} nom="Temps de débat" val=${r.tempsDebat} liste=${[0, 30, 60, 90, 120, 180, 300]} set=${tempsDebat => hote.regler({ tempsDebat })} />
+        <${Interrupteur} actif=${r.tempsIndice > 0} onChange=${x => hote.regler({ tempsIndice: x ? 30 : 0 })}>Limiter le temps par indice<//>
+        ${r.tempsIndice > 0 && html`<${Cran} nom="Temps par indice" val=${r.tempsIndice} liste=${[15, 30, 45, 60, 90]} set=${tempsIndice => hote.regler({ tempsIndice })} />`}
+        <${Interrupteur} actif=${r.tempsDebat > 0} onChange=${x => hote.regler({ tempsDebat: x ? 90 : 0 })}>Limiter le temps de débat<//>
+        ${r.tempsDebat > 0 && html`<${Cran} nom="Temps de débat" val=${r.tempsDebat} liste=${[30, 60, 90, 120, 180, 300]} set=${tempsDebat => hote.regler({ tempsDebat })} />`}
         <${Interrupteur} actif=${r.depouillement} onChange=${depouillement => hote.regler({ depouillement })}>Dévoiler les votes un par un<//>
         <${Interrupteur} actif=${r.pari} onChange=${pari => hote.regler({ pari })}>Pari secret<//>
         <${Interrupteur} actif=${r.tournoi} onChange=${tournoi => hote.regler({ tournoi })}>Tournoi en 5 parties<//>
@@ -387,7 +393,7 @@ function Salon({ v }) {
       <h2>Ambiance</h2>
       <div class="groupe">
         <${Options} nom="Thème" val=${r.theme} choix=${THEMES} set=${theme => hote.regler({ theme })} />
-        ${'speechSynthesis' in window && html`<${Interrupteur} actif=${voixActive()} onChange=${x => { localStorage.setItem('uc.voix', x ? 'oui' : 'non'); if (x) dire('La voix est activée.'); else speechSynthesis.cancel(); dessiner(); }}>Voix qui annonce les étapes<//>`}
+        <${Audio} />
       </div>
       <h2>Rôles et mots</h2>
       <div class="groupe">
@@ -426,6 +432,7 @@ function Cartes({ v }) {
 const TOURNE = 7400, ATTENTE = 500;
 let son = null;
 function tic() { // Seul l'hôte fait du bruit, pour ne pas avoir dix téléphones qui cliquettent.
+  if (!sonsActifs()) return;
   try { son ??= new AudioContext(); if (son.state !== 'running') return; const o = son.createOscillator(), g = son.createGain(), t = son.currentTime; o.frequency.value = 900; g.gain.setValueAtTime(.12, t); g.gain.exponentialRampToValueAtTime(.001, t + .04); o.connect(g).connect(son.destination); o.start(t); o.stop(t + .05); } catch {}
 }
 function Roue({ v }) {
@@ -503,7 +510,7 @@ function Indices({ v }) {
 // Le pari vient avant le vote, une seule fois par partie. On peut parier sur soi : personne ne sait s'il est Undercover.
 function Pari({ v, g }) {
   const [c, setC] = useState(null), options = v.joueurs.filter(j => j.enJeu);
-  return html`<header><h1>Ton pari secret</h1><p>${g.j.local ? `${g.j.nom}, qui` : 'Qui'} est ${v.roles?.uc === 0 ? 'Mr. White' : 'l’Undercover'} ? ${PARI} points si tu as raison.</p></header>
+  return html`<header><h1>Ton pari secret</h1><p>${g.j.local ? `${g.j.nom}, qui` : 'Qui'} est ${v.roles?.uc === 0 ? 'Mr. White' : 'l’Undercover'} ? +${PARI} points si tu as raison, −${MALUS} sinon.</p></header>
     <div class="choix" role="radiogroup" aria-label="Joueurs">${options.map(j => html`<button key=${j.pid} role="radio" aria-checked=${c === j.pid} onClick=${() => setC(j.pid)}><${Avatar} j=${j} /><span class="nom">${j.pid === g.pid ? 'Moi' : j.nom}</span><i aria-hidden="true"></i></button>`)}</div>
     <div class="actions"><${Bouton} disabled=${c == null} onClick=${() => agir({ t: 'pari', pour: c }, g.pid)}>Parier<//><button class="lien discret" onClick=${() => agir({ t: 'pari', pour: 0 }, g.pid)}>Pas de pari</button></div>`;
 }
@@ -531,7 +538,7 @@ function Deviner({ j, pid }) {
 // La révélation se joue sur scène : rideau, projecteurs qui cherchent, noir, puis pleine lumière.
 // Le début est le même pour tous les rôles, pour garder le suspense.
 function coupDeTheatre(role) {
-  try { if (son?.state !== 'running') return; const t = son.currentTime, o = son.createOscillator(), g = son.createGain(); o.type = role === 'undercover' ? 'sawtooth' : 'sine';
+  try { if (!sonsActifs() || son?.state !== 'running') return; const t = son.currentTime, o = son.createOscillator(), g = son.createGain(); o.type = role === 'undercover' ? 'sawtooth' : 'sine';
     o.frequency.setValueAtTime(role === 'civil' ? 220 : 130, t); o.frequency.exponentialRampToValueAtTime(38, t + .7); g.gain.setValueAtTime(.35, t); g.gain.exponentialRampToValueAtTime(.001, t + .9); o.connect(g).connect(son.destination); o.start(t); o.stop(t + 1); } catch {}
 }
 function Scene({ joueurs, role, avant, apres, fin }) {
@@ -598,7 +605,7 @@ function Fin({ v }) {
   }
   return html`<main class="ecran fin revelation"><header><h1>${VICTOIRE[v.gagnant]}</h1>${t && html`<p>${dernier ? 'Le tournoi est terminé.' : `Tournoi : partie ${t.n} sur ${t.total}.`}</p>`}${v.gagnant === 'blanc' && html`<p>Il a deviné le mot des Civils.</p>`}</header>
     <div class="duo">${['civil', 'undercover'].map(r => html`<figure><div class="carte vue fixe"><div class="dessous"><${Contenu} c=${v.paire[r]} /></div></div><figcaption data-role=${r}>${r === 'civil' ? 'Civils' : 'Undercover'}</figcaption></figure>`)}</div>
-    <ol class="joueurs">${classement.map(j => html`<li key=${j.pid}><${Avatar} j=${j} /><span class="nom">${j.nom}${j.role && html`<small data-role=${j.role}> ${ROLE[j.role]}</small>`}${j.pariGagne && html`<small>, pari réussi</small>`}</span><span class="gain">${j.gain ? `+${j.gain}` : ''}</span><b>${j.score}</b></li>`)}</ol>
+    <ol class="joueurs">${classement.map(j => html`<li key=${j.pid}><${Avatar} j=${j} /><span class="nom">${j.nom}${j.role && html`<small data-role=${j.role}> ${ROLE[j.role]}</small>`}${j.pariGagne && html`<small>, pari réussi</small>`}${j.pariPerdu && html`<small>, pari raté</small>`}</span><span class="gain ${j.gain < 0 ? 'perte' : ''}">${j.gain > 0 ? `+${j.gain}` : j.gain ? `−${-j.gain}` : ''}</span><b>${j.score}</b></li>`)}</ol>
     <${Souvenirs} v=${v} />
     ${!dernier && html`<${Maitre} v=${v} />${!v.mj && html`<${Ajouts} v=${v} />`}`}
     ${v.chef && dernier ? html`<div class="actions"><${Bouton} onClick=${() => agir({ t: 'podium' })}>Voir le podium<//></div>` : v.chef ? html`<div class="actions"><${Bouton} disabled=${v.joueurs.filter(j => !j.mj).length < MIN || v.mj && !v.mj.pret} onClick=${() => agir({ t: 'lancer' })}>${v.mj && !v.mj.pret ? 'Personnages à choisir' : t ? 'Partie suivante' : 'Rejouer'}<//><button class="lien" onClick=${() => agir({ t: 'salon' })}>${t ? 'Arrêter le tournoi' : 'Retour au salon'}</button></div>` : html`<p class="discret">L’hôte peut relancer une partie.</p>`}</main>`;
@@ -606,15 +613,16 @@ function Fin({ v }) {
 
 const ECRANS = { salon: Salon, cartes: Cartes, roue: Roue, indices: Indices, debat: Debat, vote: Vote, sortie: Sortie, fin: Fin, podium: Podium };
 function Jeu() {
-  const v = E.v, [regles, setRegles] = useState(false), [part, setPart] = useState(false), Ecran = ECRANS[v.phase];
+  const v = E.v, [regles, setRegles] = useState(false), [part, setPart] = useState(false), [audio, setAudio] = useState(false), Ecran = ECRANS[v.phase];
   const enPartie = !['salon', 'fin', 'podium'].includes(v.phase), moi = v.joueurs.find(j => j.pid === v.pid);
-  return html`<nav class="barre"><span class="marque"><img src="icone.svg" alt="" width="28" height="28" /><span>${v.phase === 'salon' ? 'Undercover' : v.code}${enPartie && html`<small>Manche ${v.manche}</small>`}</span></span><span class="discret">${enPartie ? `Manche ${v.manche}` : ''}</span><span class="droite"><button class="lien" onClick=${() => setRegles(true)}>Règles</button><button class="lien" onClick=${() => setPart(true)}>Quitter</button></span></nav>
+  return html`<nav class="barre"><span class="marque"><img src="icone.svg" alt="" width="28" height="28" /><span>${v.phase === 'salon' ? 'Undercover' : v.code}${enPartie && html`<small>Manche ${v.manche}</small>`}</span></span><span class="discret">${enPartie ? `Manche ${v.manche}` : ''}</span><span class="droite">${v.hote && html`<button class="lien" onClick=${() => setAudio(true)}>Son</button>`}<button class="lien" onClick=${() => setRegles(true)}>Règles</button><button class="lien" onClick=${() => setPart(true)}>Quitter</button></span></nav>
     ${E.lien && html`<p class="bandeau" role="status">${(RAISON[E.lien.e] || RAISON.coupure).join('. ')}</p>`}
     ${enPartie && moi && !moi.mj && !moi.vivant && !(v.sortie?.pid === v.pid) && html`<p class="bandeau neutre">${moi.enJeu ? 'Tu es éliminé. Regarde la suite sans rien dire.' : 'Partie en cours, tu joueras à la prochaine.'}</p>`}
     ${v.pid != null && ['indices', 'debat', 'vote', 'sortie', 'fin', 'podium'].includes(v.phase) && html`<${Reactions} />`}
     <${Ecran} key=${v.phase + v.manche + v.partie + (v.candidats || '')} v=${v} />
     ${enPartie && moi?.mj && v.paire && html`<${Coulisses} v=${v} />`}
     <${Regles} ouvert=${regles} fermer=${() => setRegles(false)} />
+    ${v.hote && html`<${Dialogue} titre="Son" ouvert=${audio} fermer=${() => setAudio(false)}><h2>Son</h2><div class="groupe"><${Audio} /></div><${Bouton} onClick=${() => setAudio(false)}>Fermer<//><//>`}
     <${Dialogue} titre="Quitter" ouvert=${part} fermer=${() => setPart(false)}><h2>${v.hote ? 'Fermer la partie ?' : 'Quitter la partie ?'}</h2><p>${v.hote ? 'Elle s’arrêtera pour tout le monde.' : 'Ta place et tes points seront perdus.'}</p><${Bouton} onClick=${quitter}>${v.hote ? 'Fermer la partie' : 'Quitter'}<//><${Bouton} secondaire autofocus onClick=${() => setPart(false)}>Rester<//><//>`;
 }
 function App() { return E.mode === 'jeu' ? html`<${Jeu} />` : E.mode === 'connexion' ? html`<${Connexion} />` : html`<${Accueil} />`; }

@@ -115,3 +115,12 @@ test('tournoi de 5 parties puis podium', () => {
   for (let k = 1; k <= 5; k++) { M.agir(S, 1, { t: 'lancer' }, true, P); assert.equal(S.tournoi.n, k); if (k === 1) assert.equal(S.joueurs[0].score, 0); if (k < 5) M.agir(S, 1, { t: 'podium' }, true); cartes(S); depart(S); indices(S); eliminer(S, 2); if (S.sortie.role === 'blanc') M.agir(S, 2, { t: 'deviner', mot: 'zz' }); M.agir(S, 1, { t: 'continuer' }, true); assert.equal(S.phase, 'fin'); }
   M.agir(S, 1, { t: 'lancer' }, true, P); assert.equal(S.phase, 'fin'); M.agir(S, 1, { t: 'podium' }, true); assert.equal(S.phase, 'podium'); M.agir(S, 1, { t: 'salon' }, true); assert.equal(S.tournoi, null);
 });
+test('pari raté : un point de moins, rien si on ne parie pas', () => {
+  const S = partie(4); cartes(S); depart(S); indices(S); const u = S.joueurs.find(j => j.role === 'undercover'), [a, b] = S.joueurs.filter(j => j.role === 'civil');
+  M.agir(S, a.pid, { t: 'pari', pour: b.pid }); M.agir(S, b.pid, { t: 'pari', pour: 0 }); M.agir(S, u.pid, { t: 'pari', pour: a.pid }); eliminer(S, u.pid); M.agir(S, 1, { t: 'continuer' }, true);
+  assert.deepEqual([a.score, b.score, u.score], [1, 2, -1]); const v = M.vue(S, a.pid).joueurs; assert.ok(v.find(j => j.pid === a.pid).pariPerdu); assert.ok(!v.find(j => j.pid === b.pid).pariPerdu);
+});
+test('sans limite de temps : pas de chrono, le débat attend les joueurs', () => {
+  const S = partie(4); Object.assign(S.reglages, { tempsIndice: 0, tempsDebat: 0 }); cartes(S); depart(S); assert.equal(M.vue(S, 1).reste, null); indices(S, true); assert.equal(S.phase, 'debat'); assert.equal(S.echeance, null);
+  M.agir(S, null, { t: 'temps' }, true); assert.equal(S.phase, 'debat'); S.joueurs.forEach(j => M.agir(S, j.pid, { t: 'pret' })); assert.equal(S.phase, 'vote');
+});

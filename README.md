@@ -14,7 +14,7 @@ Le PC sert d'écran commun ; il peut aussi jouer (réglage « Je joue aussi »).
 - **Déroulé** (sur l'hôte) : 1 à 4 tours d'indices (2 par défaut), un seul vote ou plusieurs.
 - **Indices** à l'oral ou à l'écrit. À l'écrit, ils restent affichés pendant le débat et le vote.
 - **Minuteurs** par indice et pour le débat (réglables, ou sans).
-- **Vote** : vote blanc possible, votes dévoilés un par un, pari secret (+2 points). Les deux derniers se désactivent.
+- **Vote** : vote blanc possible, votes dévoilés un par un, pari secret (+2 points, −1 s'il est raté). Les deux derniers se désactivent.
 - **Tournoi** en 5 parties, avec podium. Statistiques et historique restent sur l'appareil qui héberge.
 - **Ambiance** : thèmes manga, nuit, sakura ou cyberpunk, réactions emoji, voix sur le PC.
 - **Installation** : le site s'installe comme une app (`manifest.webmanifest`, `sw.js`).
