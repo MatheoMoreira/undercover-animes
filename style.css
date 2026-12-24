@@ -169,3 +169,45 @@ dialog::backdrop { background: rgb(0 0 0 / .35); }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .38s; animation-timing-function: var(--courbe); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; } .attente { animation-duration: 2s !important; } }
 .indices .actions { min-height: 84px; align-content: center; }
+
+/* Ajouts */
+.ajouts { display: grid; gap: 8px; text-align: center; }
+
+.dialogue .recherche { background: var(--creux); appearance: none; }
+.resultats { height: min(320px, 38dvh); overflow-y: auto; overscroll-behavior: contain; margin: 0 -8px; }
+.resultats > p { padding: 12px 8px; }
+.perso { width: 100%; display: flex; align-items: center; gap: 12px; padding: 6px 8px; border-radius: 14px; transition: background-color .3s, opacity .3s; }
+.perso:disabled { cursor: default; }
+.perso img { width: 44px; height: 58px; object-fit: cover; border-radius: 10px; background: var(--creux); flex: none; }
+.perso small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.perso i { font-style: normal; font-size: 24px; color: var(--lien); padding: 0 6px; }
+.perso .retirer { margin: 0; opacity: 1; }
+@media (hover: hover) { button.perso:hover:not(:disabled) { background: var(--creux); } }
+
+/* Roue */
+.roue { justify-content: center; gap: 30px; }
+.plateau { position: relative; max-width: min(360px, 62dvh); margin: 0 auto; }
+.disque { display: block; width: 100%; border-radius: 50%; will-change: transform; }
+.disque path { fill: var(--c); stroke: var(--fond); stroke-width: 1.2; }
+.disque text { fill: #fff; font-weight: 500; }
+.disque g { transition: opacity .6s var(--courbe); }
+.finie .disque g:not(.elu) { opacity: .22; }
+.aiguille { position: absolute; z-index: 1; top: -14px; left: 50%; width: 30px; margin-left: -15px; }
+.aiguille path { fill: var(--texte); stroke: var(--fond); stroke-width: 2; }
+@media (min-width: 860px) { .roue { max-width: 620px; } .plateau { max-width: min(540px, 62dvh); } .roue h1 { font-size: 56px; } }
+
+/* Maître du jeu et sélection */
+.maitre, .coulisses { display: grid; gap: 14px; text-align: center; }
+.coulisses { width: 100%; max-width: 440px; margin: 0 auto; padding: 0 20px 28px; text-align: left; gap: 8px; }
+.coulisses h2 { padding-left: 16px; } .coulisses .ligne span:last-child { text-align: right; }
+.case { position: relative; width: 100%; aspect-ratio: 5 / 7; border-radius: 22px; overflow: hidden; background: var(--creux); color: var(--doux); font-size: 40px; font-weight: 300; }
+.case .face { font-size: 17px; }
+.dialogue { text-align: left; } .dialogue .bouton, .dialogue > .lien { text-align: center; }
+.info { text-align: center; }
+button.ligne { width: 100%; text-align: left; }
+.ligne.cats::before { left: 16px; }
+.selection { padding: 0 8px; } .selection section + section { margin-top: 10px; }
+.selection .ligne { padding: 4px 0; } .puces { display: flex; flex-wrap: wrap; gap: 6px; }
+.selection .puce input:not(:checked) + span { color: var(--doux); text-decoration: line-through; }
+::view-transition { pointer-events: none; }
+.preparation .dialogue h2 { padding: 0; }
