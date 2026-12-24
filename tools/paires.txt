@@ -1,0 +1,187 @@
+# Une paire par ligne. Niveau (1 = connu de tous, 2 = pour fans) ; mot A ; mot B
+# Personnage : Nom affiché | Animé | Nom à chercher sur AniList (facultatif)
+[perso]
+1 ; Gojo|Jujutsu Kaisen|Satoru Gojou ; Kakashi|Naruto|Kakashi Hatake
+1 ; Luffy|One Piece|Luffy Monkey ; Natsu|Fairy Tail|Natsu Dragneel
+1 ; Goku|Dragon Ball|Gokuu Son ; Saitama|One Punch Man
+1 ; Naruto|Naruto|Naruto Uzumaki ; Asta|Black Clover
+1 ; Sasuke|Naruto|Sasuke Uchiha ; Vegeta|Dragon Ball
+1 ; Zoro|One Piece|Zoro Roronoa ; Mihawk|One Piece|Dracule Mihawk
+1 ; Sanji|One Piece ; Zenitsu|Demon Slayer|Zenitsu Agatsuma
+1 ; Nezuko|Demon Slayer|Nezuko Kamado ; Anya|Spy x Family|Anya Forger
+1 ; Light Yagami|Death Note ; Lelouch|Code Geass|Lelouch Lamperouge
+1 ; L|Death Note|L Lawliet ; Near|Death Note|Nate River
+1 ; Levi|L'Attaque des Titans ; Giyu|Demon Slayer|Giyuu Tomioka
+1 ; Mikasa|L'Attaque des Titans|Mikasa Ackerman ; Yor|Spy x Family|Yor Forger
+1 ; Eren|L'Attaque des Titans|Eren Yeager ; Kaneki|Tokyo Ghoul|Ken Kaneki
+1 ; Killua|Hunter x Hunter|Killua Zoldyck ; Sasuke|Naruto|Sasuke Uchiha
+1 ; Gon|Hunter x Hunter|Gon Freecss ; Luffy|One Piece|Luffy Monkey
+1 ; Itachi|Naruto|Itachi Uchiha ; Madara|Naruto|Madara Uchiha
+1 ; Deku|My Hero Academia|Izuku Midoriya ; Asta|Black Clover
+1 ; Bakugo|My Hero Academia|Katsuki Bakugou ; Vegeta|Dragon Ball
+1 ; All Might|My Hero Academia|Toshinori Yagi ; Escanor|Seven Deadly Sins
+1 ; Todoroki|My Hero Academia|Shouto Todoroki ; Grey|Fairy Tail|Gray Fullbuster
+1 ; Tanjiro|Demon Slayer|Tanjirou Kamado ; Yuji|Jujutsu Kaisen|Yuuji Itadori
+1 ; Rengoku|Demon Slayer|Kyoujurou Rengoku ; Ace|One Piece|Ace Portgas
+1 ; Sukuna|Jujutsu Kaisen|Sukuna Ryoumen ; Muzan|Demon Slayer|Muzan Kibutsuji
+1 ; Denji|Chainsaw Man ; Yuji|Jujutsu Kaisen|Yuuji Itadori
+1 ; Power|Chainsaw Man ; Inosuke|Demon Slayer|Inosuke Hashibira
+1 ; Nami|One Piece ; Bulma|Dragon Ball
+1 ; Robin|One Piece|Robin Nico ; Boa Hancock|One Piece
+1 ; Usopp|One Piece ; Krilin|Dragon Ball|Kuririn
+1 ; Chopper|One Piece|Chopper Tony Tony ; Happy|Fairy Tail
+1 ; Franky|One Piece ; Brook|One Piece
+1 ; Shanks|One Piece ; Barbe Blanche|One Piece|Edward Newgate
+1 ; Ace|One Piece|Ace Portgas ; Sabo|One Piece
+1 ; Baggy|One Piece|Buggy ; Hisoka|Hunter x Hunter|Hisoka Morow
+1 ; Pikachu|Pokémon ; Agumon|Digimon
+1 ; Sacha|Pokémon|Satoshi ; Tai|Digimon|Taichi Yagami
+1 ; Jessie|Pokémon|Musashi ; James|Pokémon|Kojirou
+1 ; Pierre|Pokémon|Takeshi ; Ondine|Pokémon|Kasumi
+1 ; Freezer|Dragon Ball|Freeza ; Cell|Dragon Ball
+1 ; Trunks|Dragon Ball ; Gohan|Dragon Ball|Gohan Son
+1 ; Tortue Géniale|Dragon Ball|Kame Sennin ; Jiraiya|Naruto
+1 ; Piccolo|Dragon Ball ; Vegeta|Dragon Ball
+1 ; Sakura|Naruto|Sakura Haruno ; Hinata|Naruto|Hinata Hyuuga
+1 ; Rock Lee|Naruto ; Gaï Maito|Naruto|Might Guy
+1 ; Gaara|Naruto ; Neji|Naruto|Neji Hyuuga
+1 ; Tsunade|Naruto ; Jiraiya|Naruto
+1 ; Minato|Naruto|Minato Namikaze ; Kakashi|Naruto|Kakashi Hatake
+1 ; Shikamaru|Naruto|Shikamaru Nara ; L|Death Note|L Lawliet
+1 ; Ichigo|Bleach|Ichigo Kurosaki ; Naruto|Naruto|Naruto Uzumaki
+1 ; Edward Elric|Fullmetal Alchemist ; Alphonse Elric|Fullmetal Alchemist
+1 ; Sailor Moon|Sailor Moon|Usagi Tsukino ; Sakura|Sakura chasseuse de cartes|Sakura Kinomoto
+1 ; Conan|Détective Conan|Conan Edogawa ; L|Death Note|L Lawliet
+1 ; Totoro|Mon voisin Totoro ; Sans-Visage|Le Voyage de Chihiro|Kaonashi
+1 ; Chihiro|Le Voyage de Chihiro|Chihiro Ogino ; Kiki|Kiki la petite sorcière
+1 ; Haku|Le Voyage de Chihiro ; Hauru|Le Château ambulant|Howl
+1 ; Olivier Atton|Olive et Tom|Tsubasa Oozora ; Isagi|Blue Lock|Yoichi Isagi
+1 ; Nicky Larson|City Hunter|Ryou Saeba ; Loid|Spy x Family|Loid Forger
+1 ; Sung Jinwoo|Solo Leveling|Jin-Woo Sung ; Kirito|Sword Art Online|Kazuto Kirigaya
+1 ; Doraemon|Doraemon ; Pikachu|Pokémon
+2 ; Law|One Piece|Law Trafalgar ; Kid|One Piece|Eustass Kid
+2 ; Doflamingo|One Piece|Doflamingo Donquixote ; Crocodile|One Piece
+2 ; Shinobu|Demon Slayer|Shinobu Kochou ; Mitsuri|Demon Slayer|Mitsuri Kanroji
+2 ; Makima|Chainsaw Man ; Esdeath|Akame ga Kill
+2 ; Aki|Chainsaw Man|Aki Hayakawa ; Nanami|Jujutsu Kaisen|Kento Nanami
+2 ; Megumi|Jujutsu Kaisen|Megumi Fushiguro ; Sasuke|Naruto|Sasuke Uchiha
+2 ; Nobara|Jujutsu Kaisen|Nobara Kugisaki ; Maki|Jujutsu Kaisen|Maki Zenin
+2 ; Toji|Jujutsu Kaisen|Touji Fushiguro ; Geto|Jujutsu Kaisen|Suguru Getou
+2 ; Orochimaru|Naruto ; Kabuto|Naruto|Kabuto Yakushi
+2 ; Pain|Naruto|Nagato ; Itachi|Naruto|Itachi Uchiha
+2 ; Rukia|Bleach|Rukia Kuchiki ; Mikasa|L'Attaque des Titans|Mikasa Ackerman
+2 ; Byakuya|Bleach|Byakuya Kuchiki ; Toshiro|Bleach|Toushirou Hitsugaya
+2 ; Kenpachi|Bleach|Kenpachi Zaraki ; Guts|Berserk
+2 ; Aizen|Bleach|Sousuke Aizen ; Madara|Naruto|Madara Uchiha
+2 ; Roy Mustang|Fullmetal Alchemist ; Ace|One Piece|Ace Portgas
+2 ; Saitama|One Punch Man ; Mob|Mob Psycho 100|Shigeo Kageyama
+2 ; Meliodas|Seven Deadly Sins ; Natsu|Fairy Tail|Natsu Dragneel
+2 ; Erza|Fairy Tail|Erza Scarlet ; Mikasa|L'Attaque des Titans|Mikasa Ackerman
+2 ; Rem|Re:Zero ; Ram|Re:Zero
+2 ; Frieren|Frieren ; Fern|Frieren
+2 ; Frieren|Frieren ; Emilia|Re:Zero
+2 ; Zero Two|Darling in the FranXX ; Power|Chainsaw Man
+2 ; Spike|Cowboy Bebop|Spike Spiegel ; Vash|Trigun|Vash the Stampede
+2 ; Jotaro|JoJo's Bizarre Adventure|Joutarou Kuujou ; Dio|JoJo's Bizarre Adventure|Dio Brando
+2 ; Senku|Dr. Stone|Senkuu Ishigami ; L|Death Note|L Lawliet
+2 ; Koro-sensei|Assassination Classroom ; Kakashi|Naruto|Kakashi Hatake
+2 ; Shinji|Evangelion|Shinji Ikari ; Eren|L'Attaque des Titans|Eren Yeager
+2 ; Asuka|Evangelion|Asuka Langley Souryuu ; Rei|Evangelion|Rei Ayanami
+2 ; Guts|Berserk ; Thorfinn|Vinland Saga
+2 ; Shoyo Hinata|Haikyu!!|Shouyou Hinata ; Kageyama|Haikyu!!|Tobio Kageyama
+2 ; Kuroko|Kuroko's Basket|Tetsuya Kuroko ; Shoyo Hinata|Haikyu!!|Shouyou Hinata
+2 ; Isagi|Blue Lock|Yoichi Isagi ; Bachira|Blue Lock|Meguru Bachira
+2 ; Rimuru|Moi, quand je me réincarne en Slime|Rimuru Tempest ; Ainz|Overlord|Ainz Ooal Gown
+2 ; Megumin|KonoSuba ; Aqua|KonoSuba
+2 ; Inuyasha|Inuyasha ; Sesshomaru|Inuyasha|Sesshoumaru
+2 ; Hisoka|Hunter x Hunter|Hisoka Morow ; Illumi|Hunter x Hunter|Illumi Zoldyck
+2 ; Kurapika|Hunter x Hunter ; Sasuke|Naruto|Sasuke Uchiha
+2 ; Meruem|Hunter x Hunter ; Cell|Dragon Ball
+2 ; Netero|Hunter x Hunter|Isaac Netero ; Tortue Géniale|Dragon Ball|Kame Sennin
+2 ; Seiya|Saint Seiya|Seiya Pegasus ; Shiryu|Saint Seiya|Shiryuu Dragon
+2 ; Momo|Dandadan|Momo Ayase ; Nobara|Jujutsu Kaisen|Nobara Kugisaki
+2 ; Kirito|Sword Art Online|Kazuto Kirigaya ; Asuna|Sword Art Online|Asuna Yuuki
+[titre]
+# Titre affiché | autres titres acceptés pour Mr. White (virgules) | titre à chercher
+1 ; One Piece ; Fairy Tail
+1 ; Naruto ; Bleach
+1 ; Naruto ; Boruto
+1 ; Dragon Ball Z|dbz,dragon ball ; One Punch Man|opm
+1 ; Jujutsu Kaisen|jjk ; Demon Slayer|kimetsu no yaiba,kny
+1 ; Chainsaw Man|csm ; Tokyo Ghoul
+1 ; Death Note ; Code Geass
+1 ; L'Attaque des Titans|attack on titan,snk,aot,shingeki no kyojin|Shingeki no Kyojin ; Tokyo Ghoul
+1 ; My Hero Academia|mha,boku no hero academia ; One Punch Man|opm
+1 ; Pokémon ; Digimon||Digimon Adventure
+1 ; Yu-Gi-Oh!|yugioh|Yu-Gi-Oh! Duel Monsters ; Beyblade
+1 ; Olive et Tom|captain tsubasa|Captain Tsubasa ; Blue Lock
+1 ; Hunter x Hunter|hxh ; Naruto
+1 ; Le Voyage de Chihiro|spirited away,chihiro|Sen to Chihiro no Kamikakushi ; Mon voisin Totoro|totoro|Tonari no Totoro
+1 ; Le Château ambulant|howl,chateau ambulant|Howl no Ugoku Shiro ; Princesse Mononoké|mononoke|Mononoke Hime
+1 ; Your Name|kimi no na wa|Kimi no Na wa. ; A Silent Voice|koe no katachi|Koe no Katachi
+1 ; Solo Leveling ; Sword Art Online|sao
+1 ; Spy x Family ; City Hunter|nicky larson
+1 ; Détective Conan|conan,case closed|Meitantei Conan ; Death Note
+1 ; Sailor Moon||Bishoujo Senshi Sailor Moon ; Sakura chasseuse de cartes|cardcaptor sakura,card captor|Cardcaptor Sakura
+1 ; Saint Seiya|les chevaliers du zodiaque,chevaliers du zodiaque ; Dragon Ball||Dragon Ball
+2 ; Haikyu!!|haikyuu ; Kuroko's Basket|kuroko no basket|Kuroko no Basket
+2 ; Slam Dunk ; Kuroko's Basket|kuroko no basket|Kuroko no Basket
+2 ; Black Clover ; Fairy Tail
+2 ; Fullmetal Alchemist|fma ; Black Clover
+2 ; Re:Zero|rezero|Re:Zero kara Hajimeru Isekai Seikatsu ; KonoSuba||Kono Subarashii Sekai ni Shukufuku wo!
+2 ; Berserk ; Vinland Saga
+2 ; Frieren|sousou no frieren|Sousou no Frieren ; Les Carnets de l'apothicaire|apothecary diaries,maomao|Kusuriya no Hitorigoto
+2 ; Dandadan ; Mob Psycho 100
+2 ; Cowboy Bebop ; Samurai Champloo
+2 ; Evangelion|neon genesis evangelion|Neon Genesis Evangelion ; Code Geass
+2 ; The Promised Neverland|yakusoku no neverland|Yakusoku no Neverland ; Made in Abyss
+2 ; Assassination Classroom||Ansatsu Kyoushitsu ; Great Teacher Onizuka|gto
+2 ; Parasite|parasyte,kiseijuu|Kiseijuu: Sei no Kakuritsu ; Tokyo Ghoul
+2 ; Akira ; Ghost in the Shell||Koukaku Kidoutai
+2 ; Tokyo Revengers ; Wind Breaker
+2 ; Kaiju No. 8|kaiju n8,kaiju 8|Kaijuu 8-gou ; L'Attaque des Titans|attack on titan,snk,aot,shingeki no kyojin|Shingeki no Kyojin
+2 ; Your Lie in April|shigatsu wa kimi no uso|Shigatsu wa Kimi no Uso ; A Silent Voice|koe no katachi|Koe no Katachi
+[univers]
+# Mot | précision affichée dessous (facultatif)
+1 ; Fruit du Démon|One Piece ; Doigt de Sukuna|Jujutsu Kaisen
+1 ; Sharingan|Naruto ; Geass|Code Geass
+1 ; Sharingan|Naruto ; Byakugan|Naruto
+1 ; Rasengan|Naruto ; Kamehameha|Dragon Ball
+1 ; Kamehameha|Dragon Ball ; Genki Dama|Dragon Ball
+1 ; Super Saiyan|Dragon Ball ; Gear 5|One Piece
+1 ; Poké Ball|Pokémon ; Dragon Ball|Dragon Ball
+1 ; Death Note, le carnet|Death Note ; Livre de sorts|Black Clover
+1 ; Chapeau de paille|One Piece ; Bandeau ninja|Naruto
+1 ; Akatsuki|Naruto ; Brigade fantôme|Hunter x Hunter
+1 ; Akatsuki|Naruto ; Les Lunes démoniaques|Demon Slayer
+1 ; Konoha|Naruto ; Karakura|Bleach
+1 ; Haki|One Piece ; Nen|Hunter x Hunter
+1 ; Chakra|Naruto ; Énergie occulte|Jujutsu Kaisen
+1 ; Hokage|Naruto ; Roi des pirates|One Piece
+1 ; Shinigami|Death Note, Bleach ; Démon|Demon Slayer
+1 ; Titan|L'Attaque des Titans ; Bijû|Naruto
+1 ; Vogue Merry|One Piece ; Thousand Sunny|One Piece
+1 ; Équipement tridimensionnel|L'Attaque des Titans ; Nuage magique|Dragon Ball
+1 ; Katana ; Zanpakutô|Bleach
+1 ; Manga ; Webtoon
+1 ; Opening ; Ending
+1 ; Cosplay ; Kigurumi
+1 ; VF ; VOSTFR
+1 ; Senpai ; Sensei
+1 ; Ramen ; Onigiri
+1 ; Shonen ; Seinen
+1 ; Épisode filler ; Épisode flashback
+1 ; Tournoi d'arts martiaux|Dragon Ball ; Examen Chûnin|Naruto
+1 ; Studio Ghibli ; Toei Animation
+2 ; Extension du territoire|Jujutsu Kaisen ; Bankai|Bleach
+2 ; Stand|JoJo's Bizarre Adventure ; Alter|My Hero Academia
+2 ; Pierre philosophale|Fullmetal Alchemist ; Shikon no Tama|Inuyasha
+2 ; Multiclonage|Naruto ; Substitution|Naruto
+2 ; Bataillon d'exploration|L'Attaque des Titans ; Pourfendeurs de démons|Demon Slayer
+2 ; Respiration de l'eau|Demon Slayer ; Respiration du feu|Demon Slayer
+2 ; Tsundere ; Yandere
+2 ; Isekai ; Fantasy
+2 ; MAPPA|Studio d'animation ; Ufotable|Studio d'animation
+2 ; Marine|One Piece ; Shichibukai|One Piece
+2 ; Hueco Mundo|Bleach ; Soul Society|Bleach
+2 ; Waifu ; Husbando
